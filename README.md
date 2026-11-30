@@ -4,15 +4,11 @@ Stash / Egern configs with China/foreign DNS split (Chinese domains via Alibaba/
 
 ## 配置链接（长按复制，粘贴到客户端里从 URL 下载）
 
-### Stash 新版（MagicRule 规则集）
+### Stash 新版
 
 https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/stash-magicrule.yaml
 
-### Stash 旧版
-
-https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/stash-zavier.yaml
-
-### Egern 简化版（只有国外/国内两个策略 + ApplePush 单独）
+### Egern 简化版
 
 https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/Zavier.yaml
 
