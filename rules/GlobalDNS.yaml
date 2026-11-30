@@ -2,7 +2,7 @@
 # 来源: MagicRule 国外相关规则集 (GlobalAI/SocialMediaGlobal/GlobalMedia/Global)
 #      + 手写列表 (Github.yaml / Apple_APNs)
 # 分流规则 (rules) 仍引用各自的原始规则集, 本文件只用于 dns.forward。
-# 生成时间: 2026-11-28, 合并方法见 weekly cron 的 re-derive 步骤。
+# 生成时间: 2026-11-30, 合并方法见 weekly cron 的 re-derive 步骤。
 domain_set:
 - 3dna.nationbuilder.com
 - 44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
@@ -3006,6 +3006,7 @@ domain_suffix_set:
 - ai7995.site
 - aicode.googleapis.com
 - aicoin.com
+- aicu.cc
 - aida.googleapis.com
 - aihub.top
 - aimei133.com
@@ -7566,6 +7567,7 @@ domain_suffix_set:
 - dandanplay.net
 - dandanzan.cc
 - danke4china.net
+- danmakus.com
 - danmarkbeatsbydrdre.com
 - dansmovies.com
 - danwei.org
@@ -20690,6 +20692,7 @@ domain_suffix_set:
 - soylent.com
 - sp.cool
 - spacebattles.com
+- spacedesk.net
 - spaceexplored.com
 - spacemail.com
 - spaceship-cdn.com

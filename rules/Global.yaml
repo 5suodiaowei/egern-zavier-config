@@ -1,7 +1,7 @@
 # NAME: Global
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-28 04:49:26
+# UPDATED: 2026-11-28 20:56:16
 no_resolve: true
 domain_set:
   - 3dna.nationbuilder.com
@@ -2828,6 +2828,7 @@ domain_suffix_set:
   - ai.dev
   - ai7995.site
   - aicoin.com
+  - aicu.cc
   - aihub.top
   - aimei133.com
   - aimoon.com
@@ -7230,6 +7231,7 @@ domain_suffix_set:
   - dandanplay.net
   - dandanzan.cc
   - danke4china.net
+  - danmakus.com
   - danmarkbeatsbydrdre.com
   - dansmovies.com
   - danwei.org
@@ -19747,6 +19749,7 @@ domain_suffix_set:
   - soylent.com
   - sp.cool
   - spacebattles.com
+  - spacedesk.net
   - spaceexplored.com
   - spacemail.com
   - spaceship-cdn.com
