@@ -1,7 +1,7 @@
 # NAME: Apple
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-27 09:54:55
+# UPDATED: 2026-12-02 06:16:48
 no_resolve: true
 domain_set:
   - a1.mzstatic.com
@@ -32,7 +32,6 @@ domain_set:
   - apple-relay.apple.com
   - apple-relay.fastly-edge.com
   - apple-tv-plus-press.apple.com
-  - apple.com.akadns.net
   - apple.comscoreresearch.com
   - appleid.cdn-apple.com
   - appleworldwidedeveloper.hb-api.omtrdc.net
@@ -82,7 +81,6 @@ domain_set:
   - cma.itunes.apple.com
   - cn-smp-paymentservices.apple.com
   - communities.apple.com
-  - configuration-lb.ls-apple.com.akadns.net
   - configuration.apple.com
   - configuration.apple.com.akadns.net
   - configuration.ls.apple.com
@@ -215,7 +213,6 @@ domain_set:
   - probe.siri.apple.com
   - prod-support.apple-support.akadns.net
   - publicassets.cdn-apple.com
-  - push-apple.com.akadns.net
   - radio.itunes.apple.com
   - s.mzstatic.com
   - s1.mzstatic.com
@@ -429,6 +426,7 @@ domain_suffix_set:
   - apple.com.co
   - apple.com.de
   - apple.com.do
+  - apple.com.edgekey.net
   - apple.com.edgekey.net.globalredir.akadns.net
   - apple.com.gr
   - apple.com.gy
@@ -1335,6 +1333,7 @@ domain_suffix_set:
   - icloud.com
   - icloud.com.akadns.net
   - icloud.com.cn
+  - icloud.com.edgekey.net
   - icloud.de
   - icloud.ee
   - icloud.fi

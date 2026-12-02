@@ -1,7 +1,7 @@
 # NAME: Global
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-28 20:56:16
+# UPDATED: 2026-12-02 08:10:16
 no_resolve: true
 domain_set:
   - 3dna.nationbuilder.com
@@ -19585,6 +19585,7 @@ domain_suffix_set:
   - sneakme.net
   - snjulebu.com
   - snk-corp.info
+  - snkesports.com
   - snkplaymore.info
   - snmc.io
   - snow.me
@@ -20541,7 +20542,6 @@ domain_suffix_set:
   - tenor.com
   - tensorflow.org
   - tenzinpalmo.com
-  - teo-rum.com
   - terabox.com
   - terabox1024.com
   - teraboxcdn.com

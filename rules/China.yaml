@@ -1,7 +1,7 @@
 # NAME: China
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-27 21:41:48
+# UPDATED: 2026-12-02 06:56:41
 no_resolve: true
 domain_set:
   - api.blipsandchitz.me
@@ -72,8 +72,6 @@ domain_suffix_set:
   - 123912.com
   - 123952.com
   - 123957.com
-  - 123juzi.com
-  - 123juzi.net
   - 123pan.com
   - 123panpay.com
   - 123u.com
@@ -177,6 +175,7 @@ domain_suffix_set:
   - 360buyinternational.com
   - 360chou.com
   - 360daikuan.com
+  - 360dlcdn.com
   - 360doc.com
   - 360huzhubao.com
   - 360in.com
@@ -190,6 +189,7 @@ domain_suffix_set:
   - 360safe.com
   - 360scdn.com
   - 360shouji.com
+  - 360shuke.com
   - 360simg.com
   - 360so.com
   - 360sou.com
@@ -305,7 +305,9 @@ domain_suffix_set:
   - 52tesla.com
   - 52youzai.com
   - 52z.com
+  - 53inside.com
   - 53kf.com
+  - 53zaixian.com
   - 55.com
   - 55555.ink
   - 5566ua.com
@@ -366,6 +368,7 @@ domain_suffix_set:
   - 7moor-fs1.com
   - 7moor.com
   - 7po.com
+  - 7road.com
   - 7sef.com
   - 7x24cc.com
   - 7xdown.com
@@ -406,6 +409,7 @@ domain_suffix_set:
   - 9553.com
   - 95588.com
   - 95598pay.com
+  - 95ykf.com
   - 962.net
   - 9718.com
   - 97973.com
@@ -764,6 +768,7 @@ domain_suffix_set:
   - baofeng.net
   - baomitu.com
   - baoxianshichang.com
+  - baoxuexiedu.com
   - baozou.com
   - baozoumanhua.com
   - baseopendev.com
@@ -1118,6 +1123,7 @@ domain_suffix_set:
   - capitalonline.net
   - cardbaobao.com
   - carnoc.com
+  - casarte.com
   - cbinews.com
   - cbjq.com
   - ccb.com
@@ -1256,6 +1262,7 @@ domain_suffix_set:
   - changxie.com
   - changyan.com
   - changyou.com
+  - chanpay.com
   - chaojituzi.net
   - chaonei.com
   - chaoxing.cc
@@ -1266,6 +1273,7 @@ domain_suffix_set:
   - chat.top
   - chatdrama.net
   - chatqidian.net
+  - chatterflycdn.com
   - chatwrite.net
   - chatxiaoxiang.com
   - chaz.fun
@@ -1303,6 +1311,7 @@ domain_suffix_set:
   - chinaexpressair.com
   - chinafix.com
   - chinafph.com
+  - chinahpsy.com
   - chinahr.com
   - chinahtz.com
   - chinakaoyan.com
@@ -1461,6 +1470,7 @@ domain_suffix_set:
   - cloudnanjing.com
   - cloudnanning.com
   - cloudnantong.com
+  - cloudpnr.com
   - cloudquanzhou.com
   - cloudsanya.com
   - cloudshanghai.com
@@ -1504,6 +1514,7 @@ domain_suffix_set:
   - cmf.ltd
   - cmfchina.com
   - cmfu.com
+  - cmgadx.com
   - cmicapm.com
   - cmpassport.com
   - cmpay.com
@@ -1569,6 +1580,8 @@ domain_suffix_set:
   - comsenz.com
   - cone-x.com
   - contentchina.com
+  - coocaa.com
+  - coocaatv.com
   - cookicut.com
   - coolab.top
   - coolapk.com
@@ -1755,6 +1768,8 @@ domain_suffix_set:
   - deepinos.org
   - deepseek.com
   - deepseeksvc.com
+  - deli-tools.com
+  - delicloud.com
   - dengguobi.com
   - deppon.com
   - develenv.com
@@ -1777,6 +1792,7 @@ domain_suffix_set:
   - dgjy.net
   - dgphospital.com
   - dgtle.com
+  - dhrest.com
   - dianchacha.com
   - diandao.org
   - diandian.com
@@ -1974,6 +1990,7 @@ domain_suffix_set:
   - dxmstatic.com
   - dxmyqh.com
   - dxpmedia.com
+  - dxsbb.com
   - dxy.com
   - dxycdn.com
   - dxzq.net
@@ -2036,6 +2053,8 @@ domain_suffix_set:
   - eduei.com
   - eduu.com
   - eduuu.com
+  - eebbk.com
+  - eebbk.net
   - eefcdn.com
   - eefocus.com
   - eeyy.com
@@ -2077,6 +2096,7 @@ domain_suffix_set:
   - eudic.net
   - eufycn.com
   - everbright.com
+  - everisker.com
   - ewdcloud.com
   - ewqcxz.com
   - excelbbx.net
@@ -2406,6 +2426,7 @@ domain_suffix_set:
   - gitcode.net
   - gitee.com
   - gitee.io
+  - giteeusercontent.com
   - gitv.tv
   - gk100.com
   - globrand.com
@@ -2525,6 +2546,7 @@ domain_suffix_set:
   - haidubooks.com
   - haier.com
   - haier.net
+  - haiercash.com
   - haiersmarthomes.com
   - hailuoai.com
   - haimian.com
@@ -2537,6 +2559,7 @@ domain_suffix_set:
   - hangzhouyq.com
   - hanqiuming888.com
   - hanyi.com
+  - hanyuguoxue.com
   - hao123.com
   - hao123img.com
   - hao222.com
@@ -2704,6 +2727,7 @@ domain_suffix_set:
   - huajingsec.com
   - hualv.com
   - huangyuhui.net
+  - huanle.com
   - huanleguang.com
   - huanqiu.com
   - huashangtop.com
@@ -2735,6 +2759,7 @@ domain_suffix_set:
   - huazhucorp.com
   - hubeidaily.net
   - hugecore.net
+  - huifu.com
   - huijiaoyun.com
   - huijistatic.com
   - huijiwiki.com
@@ -3239,6 +3264,7 @@ domain_suffix_set:
   - jsehealth.com
   - jsj.top
   - jslife.net
+  - jslink.com
   - jsrdgg.com
   - jstarkan.com
   - jstti.com
@@ -3366,6 +3392,7 @@ domain_suffix_set:
   - klook.com
   - klpbbs.com
   - kmeila.com
+  - kmf.com
   - knewone.com
   - knewsmart.com
   - knownsec.com
@@ -3395,6 +3422,7 @@ domain_suffix_set:
   - ksyuncdn.com
   - ksyungslb.com
   - ktv.com
+  - ku25.com
   - ku6.com
   - ku6cdn.com
   - ku6img.com
@@ -3595,6 +3623,7 @@ domain_suffix_set:
   - letvcloud.com
   - letvimg.com
   - leyuansu.com
+  - lezi.com
   - lf126.net
   - lf127.net
   - lg3000.top
@@ -3640,6 +3669,7 @@ domain_suffix_set:
   - liqucn.com
   - listenai.com
   - litessl.com
+  - littleswan.com
   - liulanqi.net
   - liulishuo.com
   - liunn.com
@@ -3678,6 +3708,7 @@ domain_suffix_set:
   - lorhf.com
   - lotpc.com
   - loupan.com
+  - lovengame.com
   - lovestu.com
   - loveutips.com
   - lppz.com
@@ -3719,6 +3750,7 @@ domain_suffix_set:
   - lxjiasu.com
   - lxway.com
   - lxzjjt.com
+  - lxzwedu.com
   - ly.com
   - lydaas.com
   - lydaas.net
@@ -3814,6 +3846,8 @@ domain_suffix_set:
   - meipai.com
   - meipian.me
   - meiqia.com
+  - meiqiacloud.com
+  - meiqiausercontent.com
   - meishichina.com
   - meishitx.com
   - meitu.com
@@ -3825,6 +3859,7 @@ domain_suffix_set:
   - meiwulist.com
   - meixincdn.com
   - meiyan.com
+  - meizgd.com
   - meizu.com
   - meloong.com
   - mengtuoshi.wang
@@ -3973,6 +4008,8 @@ domain_suffix_set:
   - mting.info
   - mtyun.com
   - mubu.com
+  - mucfc.com
+  - muchong.com
   - mugeda.com
   - mukewang.com
   - multilingual-volc.com
@@ -4137,6 +4174,7 @@ domain_suffix_set:
   - ofweek.com
   - oi-wiki.com
   - oicq88.com
+  - okii.com
   - okjike.com
   - okjk.co
   - okooo.com
@@ -4410,6 +4448,8 @@ domain_suffix_set:
   - qidian.com
   - qie.tv
   - qifeiye.com
+  - qifu.com
+  - qifu.tech
   - qihoo.com
   - qihoo.net
   - qihucdn.com
@@ -4541,6 +4581,7 @@ domain_suffix_set:
   - rmwxgame.com
   - rnote.com
   - ro.com
+  - robam.com
   - robomaster.com
   - roboneo.com
   - roborock.com
@@ -4623,6 +4664,7 @@ domain_suffix_set:
   - seewo.com
   - segmentfault.com
   - segwayrobotics.com
+  - sekorm.com
   - senachina.com
   - sencdn.com
   - seniverse.com
@@ -4696,6 +4738,7 @@ domain_suffix_set:
   - shizhuang-inc.net
   - shmetro.com
   - shobserver.com
+  - shoprobam.com
   - shopss.com
   - shouji
   - shoujihuifu.com
@@ -4756,7 +4799,9 @@ domain_suffix_set:
   - skypixel.com
   - skysea.com
   - skyworth.com
+  - skyworthbox.com
   - skyworthdigital.com
+  - skyworthiot.com
   - sl916.com
   - slbauto.com
   - slk1.net
@@ -4865,6 +4910,7 @@ domain_suffix_set:
   - stockstar.com
   - stointl.com
   - stosolution.com
+  - stzy.com
   - suanya.com
   - sui.com
   - sumkoo.com
@@ -5348,7 +5394,9 @@ domain_suffix_set:
   - umeng.com
   - umengcloud.com
   - umetrip.com
+  - umfintech.com
   - umiwi.com
+  - umpay.com
   - umsns.com
   - umtrack.com
   - unaming.info
@@ -5443,11 +5491,13 @@ domain_suffix_set:
   - vhengdata.com
   - viayoo.com
   - vic18.com
+  - vidda.tv
   - videocc.net
   - videojj.com
   - videoxiaoyouxi.com
   - vijos.org
   - vip.com
+  - vipbaihe.com
   - vipbcw.com
   - vipdlt.com
   - vipexam.org
@@ -5614,6 +5664,7 @@ domain_suffix_set:
   - wallstcn.com
   - wallstreetcn.com
   - wamawama.com
+  - wan.com
   - wandoujia.com
   - wangniuwms.com
   - wangsu.com
@@ -5745,6 +5796,7 @@ domain_suffix_set:
   - wonnder.com
   - wooyun.org
   - woozooo.com
+  - workbuddy.host
   - worktile.com
   - wosaimg.com
   - woshipm.com
@@ -5821,6 +5873,7 @@ domain_suffix_set:
   - xdtool.com
   - xdwan.com
   - xedge.cc
+  - xeknow.com
   - xesimg.com
   - xf-fund.com
   - xfdown.com
@@ -5855,6 +5908,7 @@ domain_suffix_set:
   - xiaochuanyun.com
   - xiaodutv.com
   - xiaoe-tech.com
+  - xiaoeknow.com
   - xiaogouh5.com
   - xiaohongshu.com
   - xiaohuanxiong.com
@@ -5887,6 +5941,7 @@ domain_suffix_set:
   - xiaomiwear.com
   - xiaomixiaoai.com
   - xiaomiyoupin.com
+  - xiaopaitech.com
   - xiaopeng.com
   - xiaote.net
   - xiaoting.com
@@ -5942,6 +5997,7 @@ domain_suffix_set:
   - xjoycity.com
   - xkw.com
   - xmcdn.com
+  - xmcimg.com
   - xmhouse.com
   - xmoj.tech
   - xn--8y0a063a
@@ -6091,6 +6147,7 @@ domain_suffix_set:
   - ynsj001.com
   - yo9.com
   - yocajr.com
+  - yokagames.com
   - yokaverse.com
   - yonyou.com
   - yonyoucloud.com
@@ -6099,6 +6156,7 @@ domain_suffix_set:
   - youba.com
   - youbianku.com
   - youboy.com
+  - youcash.com
   - youdao.com
   - youdaoads.com
   - youhua.com
@@ -6380,10 +6438,12 @@ domain_suffix_set:
   - zsxq.com
   - zszq.com
   - zt-express.com
+  - zt-g.com
   - ztedevices.com
   - ztemall.com
   - ztems.com
   - ztfsec.com
+  - ztgame.com
   - ztna-dingtalk.com
   - zto.com
   - zto.net
@@ -6527,7 +6587,7 @@ ip_cidr_set:
   - 101.248.0.0/15
   - 101.251.0.0/22
   - 101.251.128.0/19
-  - 101.251.176.0/22
+  - 101.251.176.0/21
   - 101.251.192.0/18
   - 101.251.80.0/20
   - 101.252.0.0/15
@@ -6766,7 +6826,6 @@ ip_cidr_set:
   - 103.21.116.0/22
   - 103.21.140.0/22
   - 103.21.176.0/22
-  - 103.210.160.0/22
   - 103.210.170.0/23
   - 103.211.220.0/22
   - 103.211.44.0/22
@@ -6817,6 +6876,7 @@ ip_cidr_set:
   - 103.222.40.0/22
   - 103.223.132.0/22
   - 103.223.144.0/20
+  - 103.223.16.0/22
   - 103.224.232.0/22
   - 103.226.57.0/24
   - 103.227.120.0/22
@@ -6927,7 +6987,6 @@ ip_cidr_set:
   - 103.250.124.0/22
   - 103.250.192.0/22
   - 103.250.216.0/22
-  - 103.250.248.0/22
   - 103.250.32.0/22
   - 103.251.124.0/22
   - 103.251.160.0/22
@@ -8293,8 +8352,6 @@ ip_cidr_set:
   - 132.237.134.0/24
   - 133.226.32.0/20
   - 134.175.0.0/16
-  - 135.84.80.0/22
-  - 136.143.176.0/23
   - 138.252.72.0/23
   - 139.129.0.0/16
   - 139.148.0.0/16
@@ -8506,9 +8563,6 @@ ip_cidr_set:
   - 163.61.202.0/23
   - 163.61.214.0/23
   - 165.101.70.0/24
-  - 165.173.128.0/23
-  - 165.173.174.0/23
-  - 165.173.180.0/22
   - 166.111.0.0/16
   - 167.139.0.0/16
   - 167.220.244.0/22
@@ -8682,7 +8736,6 @@ ip_cidr_set:
   - 198.208.63.0/24
   - 198.208.67.0/24
   - 199.244.144.0/24
-  - 199.67.64.0/23
   - 2.56.255.0/24
   - 2.58.242.0/24
   - 2.59.151.0/24
@@ -10281,7 +10334,6 @@ ip_cidr_set:
   - 8.168.0.0/14
   - 8.176.0.0/17
   - 8.176.128.0/19
-  - 8.39.54.0/23
   - 81.173.18.0/23
   - 81.173.20.0/22
   - 81.23.208.0/20

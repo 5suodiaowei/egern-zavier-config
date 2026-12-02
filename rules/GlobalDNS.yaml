@@ -2,7 +2,7 @@
 # 来源: MagicRule 国外相关规则集 (GlobalAI/SocialMediaGlobal/GlobalMedia/Global)
 #      + 手写列表 (Github.yaml / Apple_APNs)
 # 分流规则 (rules) 仍引用各自的原始规则集, 本文件只用于 dns.forward。
-# 生成时间: 2026-11-30, 合并方法见 weekly cron 的 re-derive 步骤。
+# 生成时间: 2026-12-02, 合并方法见 weekly cron 的 re-derive 步骤。
 domain_set:
 - 3dna.nationbuilder.com
 - 44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
@@ -20526,6 +20526,7 @@ domain_suffix_set:
 - sneakme.net
 - snjulebu.com
 - snk-corp.info
+- snkesports.com
 - snkplaymore.info
 - snmc.io
 - snow.me
@@ -21515,7 +21516,6 @@ domain_suffix_set:
 - tenor.com
 - tensorflow.org
 - tenzinpalmo.com
-- teo-rum.com
 - terabox.com
 - terabox1024.com
 - teraboxcdn.com

@@ -1,7 +1,7 @@
 # NAME: Privacy
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-26 13:48:49
+# UPDATED: 2026-12-02 07:36:53
 no_resolve: true
 domain_set:
   - api.segment.io
@@ -4981,7 +4981,6 @@ domain_suffix_set:
   - amo.myoyster.mx
   - amp-error-reporting.appspot.com
   - amplitude.chess.com
-  - amplitude.com
   - ampltd.medal.tv
   - ampltd.top.gg
   - ampltd2.medal.tv
