@@ -4,7 +4,7 @@
 #      + inline 后缀 (emby.alexzavier.ccwu.cc / rexnow.tv / cn)
 # 注意: 腾讯/阿里/百度/抖音四个厂商列表不在这里, 它们各有自己的转发 (走自家 DNS);
 #      分流规则 (rules) 仍引用各自的原始规则集, 本文件只用于 dns.forward。
-# 生成时间: 2026-12-02, 合并方法见 weekly cron 的 re-derive 步骤。
+# 生成时间: 2026-12-03, 合并方法见 weekly cron 的 re-derive 步骤。
 domain_set:
 - 00713915daab0be43def5c338c02c80b.dlied1.cdntips.net
 - 0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com
@@ -3315,6 +3315,7 @@ domain_suffix_set:
 - bj1.api.bing.com
 - bjcathay.com
 - bjinfobank.com
+- bjsubway.com
 - bjyouth.net
 - bkapigw.com
 - bkapps.com
@@ -3608,6 +3609,7 @@ domain_suffix_set:
 - cctime.com
 - cctv.cn
 - cctv.com
+- cctv.com.cn
 - cctv4g.com
 - cctvlib.cn
 - cctvlib.com.cn
@@ -5203,6 +5205,7 @@ domain_suffix_set:
 - gdliontech.com
 - gdmf-ados.apple.com
 - gdmf.apple.com
+- gdpass.com
 - gdrc.com
 - gdtimg.com
 - gears5.com
@@ -5411,6 +5414,9 @@ domain_suffix_set:
 - gzcqs.com
 - gzjkoa.com
 - gzlzfm.com
+- gzmtr.cc
+- gzmtr.com
+- gzmtrticket.com
 - gztv.com
 - gzwanju.com
 - gzyowin.com
@@ -6912,6 +6918,7 @@ domain_suffix_set:
 - lingkou.xyz
 - linglong.space
 - linglonglife.com
+- lingnanpass.com
 - lingshoujia.com
 - lingxigames.com
 - lingxing.com
@@ -8611,6 +8618,7 @@ domain_suffix_set:
 - shenjing.com
 - shenmayouxi.com
 - shenzhenair.com
+- shenzhenmc.com
 - shenzhentong.com
 - sheui.com
 - shfft.com
@@ -8929,6 +8937,7 @@ domain_suffix_set:
 - szhdy.com
 - szhk.com
 - szlcsc.com
+- szmc.net
 - sznews.com
 - szpgm.com
 - szu.app
@@ -10381,6 +10390,7 @@ domain_suffix_set:
 - youzu.com
 - yowhale.com
 - yoyojie.com
+- yoyoticket.com
 - yoyou.com
 - ypppt.com
 - yqb.com
@@ -10392,6 +10402,7 @@ domain_suffix_set:
 - ysepay.com
 - ysjf.com
 - yslyhr.com
+- yspapp.cn
 - ystbds.com
 - ysten.com
 - yt0.cc

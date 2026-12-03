@@ -2,7 +2,7 @@
 # 来源: MagicRule 国外相关规则集 (GlobalAI/SocialMediaGlobal/GlobalMedia/Global)
 #      + 手写列表 (Github.yaml / Apple_APNs)
 # 分流规则 (rules) 仍引用各自的原始规则集, 本文件只用于 dns.forward。
-# 生成时间: 2026-12-02, 合并方法见 weekly cron 的 re-derive 步骤。
+# 生成时间: 2026-12-03, 合并方法见 weekly cron 的 re-derive 步骤。
 domain_set:
 - 3dna.nationbuilder.com
 - 44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
@@ -24,8 +24,8 @@ domain_set:
 - ah-cdn.merge.dev
 - ahrefscomscreenshot-3b70.kxcdn.com
 - ai.developer.meta.com
-- ai.meta.com
-- aidemos.meta.com
+- ai.youdao.com
+- aicloud-fe.ydstatic.com
 - ajax.cat.net
 - ajax.microsoft.com
 - ak.sail-horizon.com
@@ -76,7 +76,6 @@ domain_set:
 - app.groovefunnels.com
 - app.viral-loops.com
 - appassets.mvtdev.com
-- apple.com.akadns.net
 - appleworldwidedeveloper.hb-api.omtrdc.net
 - appleworldwidedeveloper.sc.omtrdc.net
 - apps-static.route4me.com
@@ -185,7 +184,6 @@ domain_set:
 - assets.scaleway.com
 - assets.sendinblue.com
 - assets.shots.so
-- assets.singaporeair.com
 - assets.slater.app
 - assets.sololearn.com
 - assets.speedvitals.com
@@ -762,7 +760,6 @@ domain_set:
 - components.justanswer.com
 - components.trynow.net
 - conf.config-security.com
-- configuration-lb.ls-apple.com.akadns.net
 - connect.getflowbox.com
 - consent.fmm.io
 - content.9gtb.com
@@ -1423,6 +1420,7 @@ domain_set:
 - openaiassets.blob.core.windows.net
 - openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 - openaicomproductionae4b.blob.core.windows.net
+- openapi.youdao.com
 - openreplay-new.deel.tools
 - openseauserdata.com
 - opensignal.cdnbye.com
@@ -1523,6 +1521,8 @@ domain_set:
 - public.zoorix.com
 - q-developer-integration.us-east-1.api.aws
 - q676790b.pmhcjk.com
+- qanything.ai
+- qanything.youdao.com
 - qianfan.baidubce.com
 - qodercn-jb.oss-cn-hangzhou.aliyuncs.com
 - qualcomm.sc.omtrdc.net
@@ -1942,6 +1942,7 @@ domain_set:
 - time.akamai.com
 - time.windows.com
 - tn.txxx.tube
+- tokenplan.youdao.com
 - tomshardware-data.community.forum
 - tools.refokus.com
 - top1cdn.top1health.com
@@ -2057,7 +2058,6 @@ domain_set:
 - ws.audioscrobbler.com
 - ww2-secure.justanswer.com
 - ww2.justanswer.com
-- www-cdn.icloud.com.akadns.net
 - www-res.cablelabs.com
 - www.envoyproxy.io
 - www.fumadocs.dev
@@ -3002,12 +3002,14 @@ domain_suffix_set:
 - ai.com
 - ai.dev
 - ai.google.dev
+- ai.meta.com
 - ai.studio
 - ai7995.site
 - aicode.googleapis.com
 - aicoin.com
 - aicu.cc
 - aida.googleapis.com
+- aidemos.meta.com
 - aihub.top
 - aimei133.com
 - aimoon.com
@@ -3215,6 +3217,7 @@ domain_suffix_set:
 - aliassystems.com
 - aliasvisualizationstudio.com
 - aliaswavefront.com
+- alibabacloudsso.com
 - alicloud.com
 - aliengu.com
 - alienware.ae
@@ -3560,7 +3563,6 @@ domain_suffix_set:
 - apetube.com
 - apexlegends.com
 - api-extractor.com
-- api.amplitude.com
 - api.github.com
 - api.githubcopilot.com
 - api.instabug.com
@@ -11432,6 +11434,7 @@ domain_suffix_set:
 - grok.x.com
 - grokbot.com
 - grokipedia.com
+- grokusercontent.com
 - grooby.com
 - groq.com
 - grotty-monday.com
@@ -18647,6 +18650,7 @@ domain_suffix_set:
 - promonsterbeatsbydre.com
 - prompthero.com
 - pronstore.com
+- propertyguru.com
 - propertysex.com
 - proptiger.com
 - proquest.com
@@ -20321,6 +20325,7 @@ domain_suffix_set:
 - sing-box.app
 - sing4.lat
 - sing68.com
+- singaporeair.com
 - singfortibet.com
 - singlelogin.app
 - singlelogin.me
@@ -20699,6 +20704,7 @@ domain_suffix_set:
 - spaceship-cdn.com
 - spaceship.com
 - spacex.com
+- spacexsi.com
 - spaindisney.com
 - spankandbang.com
 - spankbang.com
@@ -22974,6 +22980,7 @@ domain_suffix_set:
 - viber.co
 - viber.com
 - viber.me
+- vibes.ai
 - vica.info
 - vice.com
 - victimsofcommunism.org

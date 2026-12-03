@@ -1,7 +1,7 @@
 # NAME: China
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-02 06:56:41
+# UPDATED: 2026-12-03 06:15:50
 no_resolve: true
 domain_set:
   - api.blipsandchitz.me
@@ -905,6 +905,7 @@ domain_suffix_set:
   - biyehome.net
   - bjcathay.com
   - bjinfobank.com
+  - bjsubway.com
   - bjyouth.net
   - bkapigw.com
   - bkapps.com
@@ -2387,6 +2388,7 @@ domain_suffix_set:
   - gcores.com
   - gdjdxy.com
   - gdliontech.com
+  - gdpass.com
   - gdrc.com
   - gdtimg.com
   - geekbang.org
@@ -2530,6 +2532,9 @@ domain_suffix_set:
   - gzcqs.com
   - gzjkoa.com
   - gzlzfm.com
+  - gzmtr.cc
+  - gzmtr.com
+  - gzmtrticket.com
   - gztv.com
   - gzwanju.com
   - gzyowin.com
@@ -3656,6 +3661,7 @@ domain_suffix_set:
   - lingkou.xyz
   - linglong.space
   - linglonglife.com
+  - lingnanpass.com
   - lingshoujia.com
   - lingxigames.com
   - lingxing.com
@@ -4718,6 +4724,7 @@ domain_suffix_set:
   - shenjing.com
   - shenmayouxi.com
   - shenzhenair.com
+  - shenzhenmc.com
   - shenzhentong.com
   - sheui.com
   - shfft.com
@@ -4952,6 +4959,7 @@ domain_suffix_set:
   - szhdy.com
   - szhk.com
   - szlcsc.com
+  - szmc.net
   - sznews.com
   - szpgm.com
   - szu.app
@@ -6183,6 +6191,7 @@ domain_suffix_set:
   - youzu.com
   - yowhale.com
   - yoyojie.com
+  - yoyoticket.com
   - yoyou.com
   - ypppt.com
   - yqb.com
@@ -7292,6 +7301,7 @@ ip_cidr_set:
   - 107.148.6.0/24
   - 107.151.212.0/24
   - 107.190.229.0/24
+  - 108.165.28.0/22
   - 109.244.0.0/16
   - 110.100.0.0/16
   - 110.116.0.0/16
@@ -8222,6 +8232,7 @@ ip_cidr_set:
   - 123.254.96.0/21
   - 123.4.0.0/14
   - 123.49.192.0/23
+  - 123.49.195.0/24
   - 123.49.231.0/24
   - 123.49.240.0/24
   - 123.49.242.0/23

@@ -1,7 +1,7 @@
 # NAME: ChinaMedia
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 18:12:07
+# UPDATED: 2026-12-03 02:45:45
 no_resolve: true
 domain_set:
   - 00713915daab0be43def5c338c02c80b.dlied1.cdntips.net
@@ -135,6 +135,7 @@ domain_suffix_set:
   - bilivideo.net
   - cctv.cn
   - cctv.com
+  - cctv.com.cn
   - cctv4g.com
   - cctvlib.cn
   - cctvlib.com.cn
@@ -148,6 +149,7 @@ domain_suffix_set:
   - chinaott.com
   - cibntv.net
   - citv.net.cn
+  - cmgadx.com
   - cnms.net.cn
   - cntv.cn
   - cntv.com.cn
@@ -275,6 +277,7 @@ domain_suffix_set:
   - youku.com.cn
   - youku.org
   - youqoo.net
+  - yspapp.cn
   - zggbdszt.cn
   - zggbdszt.com.cn
   - zggbdszt.net.cn

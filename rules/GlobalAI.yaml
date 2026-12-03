@@ -1,12 +1,12 @@
 # NAME: GlobalAI
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-26 11:31:53
+# UPDATED: 2026-12-03 00:53:08
 no_resolve: true
 domain_set:
   - ai.developer.meta.com
-  - ai.meta.com
-  - aidemos.meta.com
+  - ai.youdao.com
+  - aicloud-fe.ydstatic.com
   - alkalicore-pa.clients6.google.com
   - alkalimakersuite-pa.clients6.google.com
   - anthropic-com.ghost.io
@@ -63,11 +63,14 @@ domain_set:
   - openaiassets.blob.core.windows.net
   - openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
   - openaicomproductionae4b.blob.core.windows.net
+  - openapi.youdao.com
   - ppl-ai-file-upload.s3.amazonaws.com
   - pplx-res.cloudinary.com
   - production-copilot-host-westus.webpubsub.azure.com
   - production-openaicom-storage.azureedge.net
   - q-developer-integration.us-east-1.api.aws
+  - qanything.ai
+  - qanything.youdao.com
   - qianfan.baidubce.com
   - qodercn-jb.oss-cn-hangzhou.aliyuncs.com
   - self.events.data.microsoft.com
@@ -75,6 +78,7 @@ domain_set:
   - static.cloudflareinsights.com
   - storage.googleapis.com
   - sydney.bing.com
+  - tokenplan.youdao.com
   - webchannel-alkalimakersuite-pa.clients6.google.com
   - yiyan.baidu.com
 domain_suffix_set:
@@ -83,9 +87,11 @@ domain_suffix_set:
   - ai.cloudflare.com
   - ai.com
   - ai.google.dev
+  - ai.meta.com
   - ai.studio
   - aicode.googleapis.com
   - aida.googleapis.com
+  - aidemos.meta.com
   - aisandbox-pa.googleapis.com
   - aistudio.google.com
   - algolia.net
@@ -234,6 +240,7 @@ domain_suffix_set:
   - grok.x.com
   - grokbot.com
   - grokipedia.com
+  - grokusercontent.com
   - groq.com
   - h2o.ai
   - hailuoai.com
@@ -375,6 +382,7 @@ domain_suffix_set:
   - sillylittleguy.org
   - sora.com
   - sourcegraph.com
+  - spacexsi.com
   - spicywriter.com
   - sso.amazonaws.com
   - stability.ai
@@ -409,6 +417,7 @@ domain_suffix_set:
   - udio.com
   - v0.app
   - v0.dev
+  - vibes.ai
   - windsurf.build
   - windsurf.com
   - x.ai
