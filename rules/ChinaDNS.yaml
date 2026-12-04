@@ -4,7 +4,7 @@
 #      + inline 后缀 (emby.alexzavier.ccwu.cc / rexnow.tv / cn)
 # 注意: 腾讯/阿里/百度/抖音四个厂商列表不在这里, 它们各有自己的转发 (走自家 DNS);
 #      分流规则 (rules) 仍引用各自的原始规则集, 本文件只用于 dns.forward。
-# 生成时间: 2026-12-03, 合并方法见 weekly cron 的 re-derive 步骤。
+# 生成时间: 2026-11-28, 合并方法见 weekly cron 的 re-derive 步骤。
 domain_set:
 - 00713915daab0be43def5c338c02c80b.dlied1.cdntips.net
 - 0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com
@@ -1942,6 +1942,7 @@ domain_suffix_set:
 - 95598pay.com
 - 95ykf.com
 - 962.net
+- 96225.com
 - 9718.com
 - 97973.com
 - 97ting.com
@@ -4305,6 +4306,7 @@ domain_suffix_set:
 - cyagen.com
 - cybermondaybeats4sale.com
 - cybtc.com
+- cyctapp.com
 - cydiabc.top
 - cyol.com
 - cyol.net
@@ -5012,6 +5014,7 @@ domain_suffix_set:
 - flyme.com
 - flymeauto.com
 - fm365.com
+- fmetro.net
 - fn-mart.com
 - fnjiasu.com
 - fnnas.com
@@ -5155,6 +5158,7 @@ domain_suffix_set:
 - fymallqa9.com
 - fzaqjy.com
 - fzfinancing.com
+- fzmtr.com
 - fzwqq.com
 - g-cores.com
 - g.163.com
@@ -5419,6 +5423,7 @@ domain_suffix_set:
 - gzmtrticket.com
 - gztv.com
 - gzwanju.com
+- gzyct.com
 - gzyowin.com
 - h2os.com
 - h3c.com
@@ -5581,6 +5586,7 @@ domain_suffix_set:
 - hls-amt.itunes.apple.com
 - hls.itunes.apple.com
 - hlzqgs.com
+- hmhpay.com
 - hn-cbec.com
 - hnacargo.com
 - hnair.com
@@ -5764,6 +5770,9 @@ domain_suffix_set:
 - hzchengdun.net
 - hzdtv.tv
 - hzman.net
+- hzmetro.com
+- hzmetro.net
+- i-amtr.com
 - i-book.com
 - i-book.net
 - i360mall.com
@@ -8589,6 +8598,7 @@ domain_suffix_set:
 - shangc.net
 - shanghairc.com
 - shanghongbei.com
+- shangri-la.com
 - shangshi360.com
 - shangyexinzhi.com
 - shangzhibo.tv
@@ -8937,6 +8947,7 @@ domain_suffix_set:
 - szhdy.com
 - szhk.com
 - szlcsc.com
+- szlhtram.com
 - szmc.net
 - sznews.com
 - szpgm.com
@@ -10153,11 +10164,14 @@ domain_suffix_set:
 - xkw.com
 - xmcdn.com
 - xmcimg.com
+- xmecard.com
+- xmgdjt.net
 - xmhouse.com
 - xmoj.tech
 - xn--55qx5d
 - xn--8y0a063a
 - xn--9krt00a
+- xn--ces58mzziik1c.com
 - xn--czrs0t4phtr3a.cn
 - xn--fiq53l6wcx3kp9bc7joo6apn8a.cn
 - xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s

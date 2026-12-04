@@ -1,7 +1,7 @@
 # NAME: China
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-03 06:15:50
+# UPDATED: 2026-12-03 21:24:50
 no_resolve: true
 domain_set:
   - api.blipsandchitz.me
@@ -411,6 +411,7 @@ domain_suffix_set:
   - 95598pay.com
   - 95ykf.com
   - 962.net
+  - 96225.com
   - 9718.com
   - 97973.com
   - 97ting.com
@@ -1680,6 +1681,7 @@ domain_suffix_set:
   - cy.com
   - cyagen.com
   - cybtc.com
+  - cyctapp.com
   - cydiabc.top
   - cyol.com
   - cyol.net
@@ -2217,6 +2219,7 @@ domain_suffix_set:
   - flyme.com
   - flymeauto.com
   - fm365.com
+  - fmetro.net
   - fn-mart.com
   - fnjiasu.com
   - fnnas.com
@@ -2350,6 +2353,7 @@ domain_suffix_set:
   - fymallqa9.com
   - fzaqjy.com
   - fzfinancing.com
+  - fzmtr.com
   - fzwqq.com
   - g-cores.com
   - gaapqcloud.com
@@ -2537,6 +2541,7 @@ domain_suffix_set:
   - gzmtrticket.com
   - gztv.com
   - gzwanju.com
+  - gzyct.com
   - gzyowin.com
   - h2os.com
   - h3c.com
@@ -2677,6 +2682,7 @@ domain_suffix_set:
   - hktheone.com
   - hlgdata.com
   - hlzqgs.com
+  - hmhpay.com
   - hn-cbec.com
   - hnacargo.com
   - hnair.com
@@ -2833,6 +2839,9 @@ domain_suffix_set:
   - hzchengdun.net
   - hzdtv.tv
   - hzman.net
+  - hzmetro.com
+  - hzmetro.net
+  - i-amtr.com
   - i360mall.com
   - i3839.com
   - i8tq.com
@@ -4701,6 +4710,7 @@ domain_suffix_set:
   - shangc.net
   - shanghairc.com
   - shanghongbei.com
+  - shangri-la.com
   - shangshi360.com
   - shangyexinzhi.com
   - shangzhibo.tv
@@ -4959,6 +4969,7 @@ domain_suffix_set:
   - szhdy.com
   - szhk.com
   - szlcsc.com
+  - szlhtram.com
   - szmc.net
   - sznews.com
   - szpgm.com
@@ -6006,10 +6017,13 @@ domain_suffix_set:
   - xkw.com
   - xmcdn.com
   - xmcimg.com
+  - xmecard.com
+  - xmgdjt.net
   - xmhouse.com
   - xmoj.tech
   - xn--8y0a063a
   - xn--9krt00a
+  - xn--ces58mzziik1c.com
   - xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s
   - xn--fiq64b
   - xn--kprv4ewxfr9cpxcc7joo6apn8a.xn--fiqs8s
