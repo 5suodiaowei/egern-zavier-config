@@ -1,7 +1,7 @@
 # NAME: GlobalAI
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-12-03 00:53:08
+# UPDATED: 2026-12-05 02:08:04
 no_resolve: true
 domain_set:
   - ai.developer.meta.com
@@ -47,7 +47,6 @@ domain_set:
   - gateway.bingviz.microsoft.net
   - gateway.bingviz.microsoftapp.net
   - geminiweb-pa.clients.google.com
-  - geminiweb-pa.clients6.google.com
   - http-intake.logs.us5.datadoghq.com
   - hunyuan.tencentcloudapi.com
   - idetoolkits-hostedfiles.amazonaws.com
@@ -334,6 +333,7 @@ domain_suffix_set:
   - openai.org
   - openaiapi-site.azureedge.net
   - openaicom.imgix.net
+  - openaimerge.com
   - openart.ai
   - openclaw.ai
   - opencode.ai
@@ -373,6 +373,7 @@ domain_suffix_set:
   - robinfrontend-pa.googleapis.com
   - runway.com
   - runwayml.com
+  - searchgpt.com
   - segment.io
   - sentry.io
   - sf16-short-sg.bytedapm.com
