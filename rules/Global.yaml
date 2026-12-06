@@ -1,7 +1,7 @@
 # NAME: Global
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-04 13:29:49
+# UPDATED: 2026-12-05 10:45:00
 domain_set:
   - 3dna.nationbuilder.com
   - a-tiles.locationiq.com
@@ -15540,6 +15540,7 @@ domain_suffix_set:
   - ooni.org
   - ooyala.com
   - op7979.com
+  - openaimerge.com
   - openamt.com
   - openapiplatform.com
   - openapiservice.com
@@ -16518,6 +16519,7 @@ domain_suffix_set:
   - qcomgeo2.com
   - qctconnect.com
   - qdiehzz7.me
+  - qgcmz.com
   - qi-gong.me
   - qiandao.today
   - qianglie.com
@@ -17377,6 +17379,7 @@ domain_suffix_set:
   - seancody.com
   - seaofsolitude.com
   - search.com
+  - searchgpt.com
   - searchlightpictures.com
   - searx.me
   - seasidestory.tokyo
@@ -20559,6 +20562,7 @@ domain_suffix_set:
   - waccas.com
   - waffle1999.com
   - waifu2x.net
+  - waifulabs.com
   - wainao.me
   - waisongcha.com
   - wakatime.com
@@ -21351,6 +21355,7 @@ domain_suffix_set:
   - xn--ruq8a011kt6y.xn--hxt814e
   - xn--sgt856gbjl.cc
   - xn--sjqr38j.com
+  - xn--tiq30f9x7a5ym3tz.com
   - xn--tkry91n.com
   - xn--u2u927b.com
   - xn--ubt498knmf.com

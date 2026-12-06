@@ -1,7 +1,7 @@
 # NAME: China
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-05 03:42:28
+# UPDATED: 2026-12-05 14:37:49
 no_resolve: true
 domain_set:
   - api.blipsandchitz.me
@@ -8585,7 +8585,6 @@ ip_cidr_set:
   - 163.61.202.0/23
   - 163.61.214.0/23
   - 165.101.70.0/24
-  - 165.99.4.0/24
   - 166.111.0.0/16
   - 167.139.0.0/16
   - 167.220.244.0/22
