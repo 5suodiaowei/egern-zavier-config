@@ -1,7 +1,7 @@
 # NAME: Global
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-05 10:45:00
+# UPDATED: 2026-12-06 12:52:44
 domain_set:
   - 3dna.nationbuilder.com
   - a-tiles.locationiq.com
@@ -12,6 +12,7 @@ domain_set:
   - adkit.9pub.io
   - adobeereg.com
   - aff.equalweb.com
+  - affportal.bhphoto.com
   - agb9r0ad.qllfkl.com
   - ah-cdn.merge.dev
   - ahrefscomscreenshot-3b70.kxcdn.com
@@ -48,14 +49,11 @@ domain_set:
   - app.groovefunnels.com
   - app.viral-loops.com
   - appassets.mvtdev.com
-  - appleworldwidedeveloper.hb-api.omtrdc.net
-  - appleworldwidedeveloper.sc.omtrdc.net
   - apps-static.route4me.com
   - apps.bazaarvoice.com
   - apps.paidy.com
   - apps.profitihub.com
   - apps.sophi.io
-  - asahishimbun.sc.omtrdc.net
   - asset.chase.com
   - asset.jamieoliver.com
   - assets-cdn.abcotvs.net
@@ -224,7 +222,6 @@ domain_set:
   - barracuda-assets.zoovu.com
   - barracuda-cdn.zoovu.com
   - bbs.boingboing.net
-  - beatselectronicsllc.tt.omtrdc.net
   - before.good-apps.co
   - beta.eslint-react.xyz
   - bhl.scpwikicn.com
@@ -329,6 +326,7 @@ domain_set:
   - cdn.bogos.io
   - cdn.boldmethod.com
   - cdn.boostcommerce.io
+  - cdn.branch.io
   - cdn.brandfetch.io
   - cdn.britannica.com
   - cdn.builder.io
@@ -489,6 +487,7 @@ domain_set:
   - cdn.nperf.com
   - cdn.omnicalculator.com
   - cdn.one.store
+  - cdn.onesignal.com
   - cdn.onetime.dog
   - cdn.onfastspring.com
   - cdn.pagefly.io
@@ -563,7 +562,6 @@ domain_set:
   - cdn.stonly.com
   - cdn.streamlabs.com
   - cdn.studio.f5.com
-  - cdn.substack.com
   - cdn.sunofbeaches.com
   - cdn.super.com
   - cdn.svgator.com
@@ -709,6 +707,7 @@ domain_set:
   - components.trynow.net
   - conf.config-security.com
   - connect.getflowbox.com
+  - connect.nosto.com
   - consent.fmm.io
   - content.9gtb.com
   - content.any.run
@@ -731,7 +730,6 @@ domain_set:
   - craftassets.unraid.net
   - creativajs.altervista.org
   - creative.eizzih.com
-  - creator-image.javhd.com
   - crl.microsoft.com
   - crl.versign.net
   - crl3.digicert.com
@@ -784,7 +782,6 @@ domain_set:
   - dz2cdn1.dzone.com
   - e.calibermind.com
   - e3.365dm.com
-  - ea.tt.omtrdc.net
   - edge.marker.io
   - edge.personalizer.io
   - edge.sitecorecloud.io
@@ -802,8 +799,6 @@ domain_set:
   - eslint-react.xyz
   - eslint.org
   - eslint.style
-  - espn.hb.omtrdc.net
-  - espndotcom.tt.omtrdc.net
   - eu-images.contentstack.com
   - eu.cdnbye.com
   - eu.hamreus.com
@@ -845,7 +840,6 @@ domain_set:
   - files.thehackernews.com
   - files.writefreely.org
   - filestore.fortinet.com
-  - firebase-settings.crashlytics.com
   - firstsearch.oclc.org
   - flagsapi.com
   - flows.trysavvy.com
@@ -871,6 +865,7 @@ domain_set:
   - g-static.ap4r.com
   - gannett-cdn.ex.co
   - genesis-cdn.ff.com
+  - geoip-js.com
   - geojson.io
   - geoserveis.icgc.cat
   - gfx-data.news-engineering.aws.wapo.pub
@@ -1014,17 +1009,13 @@ domain_set:
   - images.wsjcommerce.net
   - images.wurstclient.net
   - images.youracclaim.com
-  - images1.cmp.optimizely.com
   - images1.vinted.net
   - images1.welcomesoftware.com
   - images10.newegg.com
-  - images2.cmp.optimizely.com
   - images2.giant-bicycles.com
   - images2.vudu.com
   - images2.welcomesoftware.com
-  - images3.cmp.optimizely.com
   - images3.welcomesoftware.com
-  - images4.cmp.optimizely.com
   - images4.welcomesoftware.com
   - images7.design-editor.com
   - images8.design-editor.com
@@ -1136,6 +1127,7 @@ domain_set:
   - js.klarna.com
   - js.memberful.com
   - js.navattic.com
+  - js.partnerstack.com
   - js.pngtree.com
   - js.prosopo.io
   - js.puter.com
@@ -1154,18 +1146,15 @@ domain_set:
   - jssdkcdns.mparticle.com
   - kdata1.com
   - learn-attachment.microsoft.com
-  - learn.optimizely.com
   - lecontent.sololearn.com
   - legacy-us-images.foundryco.app
   - lf16-larkversion.larksuitecdn.com
-  - lgelectronics.122.2o7.net
   - libraries.hund.io
   - licdn.cn.cdn20.com
   - lift-ai-js.marketlinc.com
   - light.spicegems.org
   - link.storjshare.io
   - link.theplatform.com
-  - linkedin.sc.omtrdc.net
   - linkstorage.linkfire.com
   - live-patreon-marketing.pantheonsite.io
   - live.fanmingming.com
@@ -1288,7 +1277,6 @@ domain_set:
   - ntp5.ntp-servers.net
   - ntp6.ntp-servers.net
   - ntp7.ntp-servers.net
-  - nvidia.tt.omtrdc.net
   - o.n1mp.org
   - oaos-resources.allstate.com
   - objects.hit.moe
@@ -1296,11 +1284,11 @@ domain_set:
   - ocsp.microsoft.com
   - oneocsp.microsoft.com
   - ood.opsource.net
+  - ooo.0o0.ooo
   - open-vsx.org
   - openreplay-new.deel.tools
   - openseauserdata.com
   - opensignal.cdnbye.com
-  - optimizely.com
   - organizer.bizzabo.com
   - oss.1p3a.com
   - oss.moe.cat
@@ -1389,7 +1377,6 @@ domain_set:
   - public.popclip.app
   - public.zoorix.com
   - q676790b.pmhcjk.com
-  - qualcomm.sc.omtrdc.net
   - quriobot.com
   - r2.1hanime.com
   - r2.dejavu.moe
@@ -1409,6 +1396,7 @@ domain_set:
   - res2.weblium.site
   - resizing.flixster.com
   - resource-accel.fs.com
+  - resource.flomoapp.com
   - resource.fs.com
   - resource.tnlmediagene.com
   - resources.allstate.com
@@ -1449,6 +1437,7 @@ domain_set:
   - s.gishan.cc
   - s.midishow.net
   - s.slideme.org
+  - s.w-x.co
   - s1.coincarp.com
   - s1.divhunt.com
   - s1.maxstream.org
@@ -1523,6 +1512,7 @@ domain_set:
   - sites.super.so
   - skills-assets.pstmn.io
   - sl3-cdn.karousell.com
+  - sm.pcmag.com
   - sn-s3-cdn.angry.im
   - snippet.growsumo.com
   - snippet.maze.co
@@ -1537,8 +1527,6 @@ domain_set:
   - st.dynamicyield.com
   - st.prntscr.com
   - staging-pubfeed.linkby.com
-  - standchartbank.sc.omtrdc.net
-  - standchartbank.tt.omtrdc.net
   - starlight.nebula.tv
   - start-page.buffer.com
   - static-00.iconduck.com
@@ -1622,6 +1610,7 @@ domain_set:
   - static.gopro.com
   - static.helpjuice.com
   - static.hosting.com
+  - static.hotjar.com
   - static.hubspot.com
   - static.hugedomains.com
   - static.ifunny.co
@@ -1633,7 +1622,6 @@ domain_set:
   - static.isitetv.com
   - static.izanmei.icu
   - static.j51.net
-  - static.javhd.com
   - static.jup.ag
   - static.k2s.cc
   - static.karousell.com
@@ -1807,6 +1795,7 @@ domain_set:
   - twenty-icons.com
   - typescript-eslint.io
   - typescript.visualstudio.com
+  - udata.namespace.so
   - uhf.microsoft.com
   - ui.contentstack.com
   - ui.powerreviews.com
@@ -1843,7 +1832,6 @@ domain_set:
   - videos.elephas.app
   - videos2.edclub.com
   - vip.dytt-img.com
-  - vmware.tt.omtrdc.net
   - vscode.blob.core.windows.net
   - vscode.search.windows.net
   - vsmarketplacebadge.apphb.com
@@ -1879,12 +1867,12 @@ domain_set:
   - widget.usepylon.com
   - widget.user.com
   - widget.usersnap.com
-  - widget.uservoice.com
   - widgets-red.media.weather.com
   - widgets.automizely.com
   - widgets.goaffpro.app
   - widgets.listenlive.co
   - widgets.media.weather.com
+  - widgets.outbrain.com
   - widgets.tree-nation.com
   - widgets.turnto.com
   - widgets.zohosalesiq.com
@@ -5562,6 +5550,8 @@ domain_suffix_set:
   - bybit.biz
   - bybit.cloud
   - bybit.com
+  - bybit.kz
+  - bybit.org
   - bybitglobal.com
   - bycbe.com
   - bycsi.com
@@ -5583,7 +5573,6 @@ domain_suffix_set:
   - c-msedge.net
   - c-span.org
   - c-spanvideo.org
-  - c.go-mpulse.net
   - c.mi.com
   - c0930.com
   - c2cx.com
@@ -5873,8 +5862,6 @@ domain_suffix_set:
   - cdn.imghaste.com
   - cdn.manage.runcloud.io
   - cdn.neustar
-  - cdn.optimizely.com
-  - cdn.pubnub.com
   - cdn.rollbar.com
   - cdn.runcloud.io
   - cdn.segment.com
@@ -6233,6 +6220,7 @@ domain_suffix_set:
   - cla-assistant.io
   - clamwin.com
   - claravenger.com
+  - clarity.ms
   - clarivate.com
   - clash.com
   - clashmi.app
@@ -6668,6 +6656,7 @@ domain_suffix_set:
   - crunchyrollcdn.com
   - crustwebsites.net
   - cruxpool.com
+  - crwdcntrl.net
   - crypto.com
   - cryptocompare.com
   - cryptoid.info
@@ -6755,6 +6744,7 @@ domain_suffix_set:
   - cuty.io
   - cve.org
   - cwcams.com
+  - cws.conviva.com
   - cwwcdn.com
   - cx
   - cxacg.com
@@ -8284,6 +8274,7 @@ domain_suffix_set:
   - evanottyvideos.com
   - evemodels.com
   - events.backtrace.io
+  - events.statsigapi.net
   - eventsinfocus.org
   - everia.club
   - everipedia.org
@@ -8682,6 +8673,7 @@ domain_suffix_set:
   - feanonlinear.com
   - featureassets.org
   - featurecam.com
+  - featuregates.org
   - fecbbok.com
   - fecbooc.com
   - fecbook.com
@@ -8732,6 +8724,7 @@ domain_suffix_set:
   - fetishshrine.com
   - fetlife.com
   - ff.im
+  - ffbbbdc6d3c353211fe2ba39c9f744cd.com
   - ffddff.com
   - fffdm.com
   - fffucked.com
@@ -8910,9 +8903,11 @@ domain_suffix_set:
   - flowvy.io
   - flowwow-images.com
   - flowwow.com
+  - flsrv.net
   - fluffychat.im
   - fluidfxapp.com
   - fluidpreview.com
+  - flurry.com
   - flutter.dev
   - flutterapp.com
   - fluxer.app
@@ -9878,6 +9873,7 @@ domain_suffix_set:
   - go-lang.com
   - go-lang.net
   - go-lang.org
+  - go-mpulse.net
   - go.com
   - go.dev
   - go141.com
@@ -10909,6 +10905,7 @@ domain_suffix_set:
   - hsbcnet.com
   - hsbcprivatebank.com
   - hsbrowserreports.com
+  - hscollectedforms.net
   - hsex.icu
   - hsex.men
   - hsex.tv
@@ -14817,6 +14814,7 @@ domain_suffix_set:
   - newmonsterbeatsheadphones.com
   - newpipe.net
   - newpppp.com
+  - newrelic.com
   - newrepublic.com
   - news18.com
   - news24.com
@@ -15202,6 +15200,7 @@ domain_suffix_set:
   - npr.org
   - npsboost.com
   - nptsibinbank.com
+  - nr-data.net
   - nradio.me
   - nrdh99.buzz
   - nrooms-dh.sbs
@@ -15540,7 +15539,6 @@ domain_suffix_set:
   - ooni.org
   - ooyala.com
   - op7979.com
-  - openaimerge.com
   - openamt.com
   - openapiplatform.com
   - openapiservice.com
@@ -16972,6 +16970,7 @@ domain_suffix_set:
   - rjgsp.buzz
   - rjgsp1.buzz
   - rk.com
+  - rlcdn.com
   - rlczdo.xyz
   - rlwlw.com
   - rm2029.com
@@ -17294,6 +17293,7 @@ domain_suffix_set:
   - sc-cdn.com
   - sc-cdn.net
   - sc-gw.com
+  - sc-static.net
   - sc.com
   - sca-tolo.info
   - scala-lang.org
@@ -17894,6 +17894,7 @@ domain_suffix_set:
   - sketchfab.com
   - skillbox.pro
   - skillshare.com
+  - skimresources.com
   - skimtube.com
   - skinstrip.net
   - skinswap.com
@@ -18325,6 +18326,7 @@ domain_suffix_set:
   - standardsuniversity.org
   - standupfortibet.org
   - standwithhk.org
+  - stapecdn.com
   - star-brasil.com
   - star-conflict.com
   - star-latam.com
@@ -19201,6 +19203,7 @@ domain_suffix_set:
   - tinyurl.com
   - tiohentai.com
   - tipas.net
+  - tiqcdn.com
   - tire-cadcam.com
   - tiresplus.com
   - titanfall.com
@@ -19852,6 +19855,7 @@ domain_suffix_set:
   - usersdrive.com
   - usertesting.com
   - usertrust.com
+  - uservoice.com
   - usocial.pro
   - ustibetcommittee.org
   - ustream.tv
@@ -21041,6 +21045,7 @@ domain_suffix_set:
   - wsjplus.com
   - wsjshop.com
   - wsjwine.com
+  - wsot2022.com
   - wtfpass.com
   - wtfpeople.com
   - wtmobile.com
