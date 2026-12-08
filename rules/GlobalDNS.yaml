@@ -1391,6 +1391,8 @@ domain_set:
 - ntp6.ntp-servers.net
 - ntp7.ntp-servers.net
 - o.n1mp.org
+- o207216.ingest.sentry.io
+- o207216.ingest.us.sentry.io
 - oaos-resources.allstate.com
 - objects.hit.moe
 - ocsp.digicert.com

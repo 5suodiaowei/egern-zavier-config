@@ -1,7 +1,7 @@
 # NAME: GlobalAI
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-12-05 02:08:04
+# UPDATED: 2026-12-07 05:30:23
 no_resolve: true
 domain_set:
   - ai.developer.meta.com
@@ -56,6 +56,8 @@ domain_set:
   - location.microsoft.com
   - notebooklm-pa.googleapis.com
   - notebooklm.googleapis.com
+  - o207216.ingest.sentry.io
+  - o207216.ingest.us.sentry.io
   - odc.officeapps.live.com
   - openai-api.arkoselabs.com
   - openai.qualtrics.com
