@@ -1,7 +1,7 @@
 # NAME: ChinaIPs
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-07 20:48:58
+# UPDATED: 2026-12-08 17:12:55
 no_resolve: true
 ip_cidr_set:
   - 1.0.1.0/24
@@ -9472,6 +9472,7 @@ ip_cidr_set:
   - 218.240.160.0/21
   - 218.240.168.0/24
   - 218.240.176.0/20
+  - 218.241.112.0/22
   - 218.241.113.0/24
   - 218.241.114.0/23
   - 218.241.116.0/23
