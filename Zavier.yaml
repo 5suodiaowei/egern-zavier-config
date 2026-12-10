@@ -1,5 +1,5 @@
-# Egern 简化版 by Muse for Zavier — 只有 Global/Domestic 两个策略 + ApplePush 单独
-# 规则集: Domestic 用 MagicRule 大集合 (China/ChinaIPs/ChinaMedia/ChinaGame/ChinaIPTV),
+# Egern 简化版 by Muse for Zavier — 只有 Global/CN 两个策略 + ApplePush 单独
+# 规则集: CN 用 MagicRule 大集合 (China/ChinaIPs/ChinaMedia/ChinaGame/ChinaIPTV),
 # Global 无单独规则集, 全部走默认 -> Global
 # DNS 转发: 拦截最前, 厂商域名走自家 DNS (Tencent/Alibaba/Baidu/NetEase/DouYin), 其余国内域名走 ChinaDNS 大合集 -> CN DNS, 国外域名走 GlobalDNS 大合集 -> Global DNS, 其余全部走兜底 -> Global DNS
 # Egern >= v2.20.0 | 导入: Egern > 配置 > 从 URL 下载本文件, 然后把 Subscription 里的占位订阅链接换成自己的订阅链接
@@ -165,7 +165,7 @@ policy_groups:
     - TW
     icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Proxy.png
 - select:
-    name: Domestic
+    name: CN
     policies:
     - DIRECT
     - US
@@ -241,44 +241,44 @@ rules:
     policy: ApplePush
 - rule_set:
     match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/Apple.yaml
-    policy: Domestic
+    policy: CN
 # api.github.com 直连 (MeloX 查更新用，代理共享 IP 会撞 GitHub API 限额报 -1011)
 - domain:
     match: api.github.com
-    policy: Domestic
+    policy: CN
 - rule_set:
     match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/Github.yaml
     policy: Global
 - rule_set:
     match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/Microsoft.yaml
-    policy: Domestic
+    policy: CN
 - rule_set:
     match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/NetEase.yaml
-    policy: Domestic
+    policy: CN
 - rule_set:
     match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/NetEaseMusic.yaml
-    policy: Domestic
+    policy: CN
 - rule_set:
     match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/NeteaseCloud.yaml
-    policy: Domestic
+    policy: CN
 - rule_set:
     match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/China.yaml
-    policy: Domestic
+    policy: CN
 - rule_set:
     match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/ChinaIPs.yaml
-    policy: Domestic
+    policy: CN
 - rule_set:
     match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/ChinaMedia.yaml
-    policy: Domestic
+    policy: CN
 - rule_set:
     match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/ChinaGame.yaml
-    policy: Domestic
+    policy: CN
 - rule_set:
     match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/ChinaIPTV.yaml
-    policy: Domestic
+    policy: CN
 - geoip:
     match: CN
-    policy: Domestic
+    policy: CN
 - default:
     policy: Global
 # 模块 (2026-11-23 他让加的两个小组件; 引用原作者链接, 不经过仓库)
