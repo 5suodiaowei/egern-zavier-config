@@ -32,19 +32,29 @@ dns:
     - 180.184.1.1
     - 180.184.2.2
     国内DNS:
+    - https://1.12.12.12/dns-query
+    - https://223.5.5.5/dns-query
     - https://dns.alidns.com/dns-query
     - https://doh.pub/dns-query
     国外DNS:
+    - https://1.1.1.1/dns-query
+    - https://8.8.8.8/dns-query
     - https://cloudflare-dns.com/dns-query
     - https://dns.google/dns-query
+    谷歌DNS:
+    - https://dns.google/dns-query
+    - https://8.8.8.8/dns-query
+    Cloudflare DNS:
+    - https://1.1.1.1/dns-query
+    - https://cloudflare-dns.com/dns-query
   forward:
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/AdvertisingLite.yaml
-      value: REJECT
+      value: reject
       disabled: false
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/Privacy.yaml
-      value: REJECT
+      value: reject
       disabled: false
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/Tencent.yaml
@@ -75,6 +85,14 @@ dns:
       value: 国内DNS
       disabled: false
   - proxy_rule_set:
+      match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/Google.yaml
+      value: 谷歌DNS
+      disabled: false
+  - proxy_rule_set:
+      match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/Cloudflare.yaml
+      value: Cloudflare DNS
+      disabled: false
+  - proxy_rule_set:
       match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/GlobalDNS.yaml
       value: 国外DNS
       disabled: false
@@ -84,18 +102,33 @@ dns:
       disabled: false
   hosts:
     dns.google:
-    - 8.8.8.8, 8.8.4.4, 2001:4860:4860::8888, 2001:4860:4860::8844
+    - 8.8.8.8
+    - 8.8.4.4
+    - 2001:4860:4860::8888
+    - 2001:4860:4860::8844
     cloudflare-dns.com:
-    - 104.16.249.249, 104.16.248.249, 2606:4700::6810:f8f9, 2606:4700::6810:f9f9
+    - 104.16.249.249
+    - 104.16.248.249
+    - 2606:4700::6810:f8f9
+    - 2606:4700::6810:f9f9
     dns.alidns.com:
-    - 223.5.5.5, 223.6.6.6, 2400:3200:baba::1, 2400:3200::1
+    - 223.5.5.5
+    - 223.6.6.6
+    - 2400:3200:baba::1
+    - 2400:3200::1
     doh.pub:
-    - 1.12.12.12, 120.53.53.53
+    - 1.12.12.12
+    - 120.53.53.53
     dot.pub:
-    - 1.12.12.12, 120.53.53.53
+    - 1.12.12.12
+    - 120.53.53.53
   proxy_nameservers:
   - https://223.5.5.5/dns-query
   - https://1.12.12.12/dns-query
+  block_ips:
+  - 0.0.0.0
+  - 127.0.0.1
+  public_ip_lookup_url: https://ifconfig.me/ip
 real_ip_domains:
 - lancache.steamcontent.com
 - '*.msftconnecttest.com'
