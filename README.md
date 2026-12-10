@@ -1,12 +1,8 @@
 # stash-zavier-config
 
-Stash / Egern configs with China/foreign DNS split (Chinese domains via Alibaba/Tencent DNS, foreign domains via Google/Cloudflare DNS).
+Egern configs with China/foreign DNS split (Chinese domains via Alibaba/Tencent DNS, foreign domains via Google/Cloudflare DNS).
 
 ## 配置链接（长按复制，粘贴到客户端里从 URL 下载）
-
-### Stash 新版
-
-https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/stash-magicrule.yaml
 
 ### Egern 简化版
 
