@@ -152,7 +152,7 @@ policy_groups:
     urls:
     - http://your-service-provider
     hidden: false
-    icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Static.png
+    icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Proxy.png
 - select:
     name: Global
     policies:
@@ -174,7 +174,7 @@ policy_groups:
     - KR
     - SG
     - TW
-    icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Direct.png
+    icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/China.png
 - auto_test:
     name: US
     policies:
