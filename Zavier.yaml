@@ -206,13 +206,6 @@ rules:
 - rule_set:
     match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/Apple_APNs.yaml
     policy: ApplePush
-- domain_suffix:
-    match: emby.alexzavier.ccwu.cc
-    policy: 国内
-# Rex 播放器 API (exact domain, mirrors the rule in his Egern UI)
-- domain:
-    match: api.rexnow.tv
-    policy: 国内
 - rule_set:
     match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/Apple.yaml
     policy: 国内
