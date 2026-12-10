@@ -1,4 +1,4 @@
-# stash-zavier-config
+# egern-zavier-config
 
 Egern configs with China/foreign DNS split (Chinese domains via Alibaba/Tencent DNS, foreign domains via Google/Cloudflare DNS).
 
@@ -6,7 +6,7 @@ Egern configs with China/foreign DNS split (Chinese domains via Alibaba/Tencent 
 
 ### Egern 简化版
 
-https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/Zavier.yaml
+https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/Zavier.yaml
 
 ## 说明
 

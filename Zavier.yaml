@@ -39,43 +39,43 @@ dns:
     - https://dns.google/dns-query
   forward:
   - proxy_rule_set:
-      match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/AdvertisingLite.yaml
+      match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/AdvertisingLite.yaml
       value: REJECT
       disabled: false
   - proxy_rule_set:
-      match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/Privacy.yaml
+      match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/Privacy.yaml
       value: REJECT
       disabled: false
   - proxy_rule_set:
-      match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/Tencent.yaml
+      match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/Tencent.yaml
       value: 腾讯
       disabled: false
   - proxy_rule_set:
-      match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/Alibaba.yaml
+      match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/Alibaba.yaml
       value: 阿里
       disabled: false
   - proxy_rule_set:
-      match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/Baidu.yaml
+      match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/Baidu.yaml
       value: 百度
       disabled: false
   - proxy_rule_set:
-      match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/NetEase.yaml
+      match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/NetEase.yaml
       value: 网易
       disabled: false
   - proxy_rule_set:
-      match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/NetEaseMusic.yaml
+      match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/NetEaseMusic.yaml
       value: 网易
       disabled: false
   - proxy_rule_set:
-      match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/DouYin.yaml
+      match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/DouYin.yaml
       value: 抖音
       disabled: false
   - proxy_rule_set:
-      match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/ChinaDNS.yaml
+      match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/ChinaDNS.yaml
       value: 国内DNS
       disabled: false
   - proxy_rule_set:
-      match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/GlobalDNS.yaml
+      match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/GlobalDNS.yaml
       value: 国外DNS
       disabled: false
   - domain_wildcard:
@@ -235,78 +235,78 @@ policy_groups:
     icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Apple.png
 rules:
 - rule_set:
-    match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/AdvertisingLite.yaml
+    match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/AdvertisingLite.yaml
     policy: REJECT
 - rule_set:
-    match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/Privacy.yaml
+    match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/Privacy.yaml
     policy: REJECT
 - rule_set:
-    match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/Apple_APNs.yaml
+    match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/Apple_APNs.yaml
     policy: ApplePush
 - domain_suffix:
     match: emby.alexzavier.ccwu.cc
     policy: 国内
 - rule_set:
-    match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/Yuchu.yaml
+    match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/Yuchu.yaml
     policy: 予初服
 - rule_set:
-    match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/Haitun.yaml
+    match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/Haitun.yaml
     policy: 海豚服
 - rule_set:
-    match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/9527.yaml
+    match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/9527.yaml
     policy: 9527服
 # Rex 播放器 API (exact domain, mirrors the rule in his Egern UI)
 - domain:
     match: api.rexnow.tv
     policy: 国内
 - rule_set:
-    match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/Apple.yaml
+    match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/Apple.yaml
     policy: 国内
 # api.github.com 直连 (MeloX 查更新用，代理共享 IP 会撞 GitHub API 限额报 -1011)
 - domain:
     match: api.github.com
     policy: 国内
 - rule_set:
-    match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/Github.yaml
+    match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/Github.yaml
     policy: 国外
 - rule_set:
-    match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/Microsoft.yaml
+    match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/Microsoft.yaml
     policy: 国内
 - rule_set:
-    match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/NetEase.yaml
+    match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/NetEase.yaml
     policy: 国内
 - rule_set:
-    match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/NetEaseMusic.yaml
+    match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/NetEaseMusic.yaml
     policy: 国内
 - rule_set:
-    match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/NeteaseCloud.yaml
+    match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/NeteaseCloud.yaml
     policy: 国内
 - rule_set:
-    match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/China.yaml
+    match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/China.yaml
     policy: 国内
 - rule_set:
-    match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/ChinaIPs.yaml
+    match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/ChinaIPs.yaml
     policy: 国内
 - rule_set:
-    match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/ChinaMedia.yaml
+    match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/ChinaMedia.yaml
     policy: 国内
 - rule_set:
-    match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/ChinaGame.yaml
+    match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/ChinaGame.yaml
     policy: 国内
 - rule_set:
-    match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/ChinaIPTV.yaml
+    match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/ChinaIPTV.yaml
     policy: 国内
 - rule_set:
-    match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/GlobalAI.yaml
+    match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/GlobalAI.yaml
     policy: 国外
 - rule_set:
-    match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/SocialMediaGlobal.yaml
+    match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/SocialMediaGlobal.yaml
     policy: 国外
 - rule_set:
-    match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/GlobalMedia.yaml
+    match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/GlobalMedia.yaml
     policy: 国外
 - rule_set:
-    match: https://raw.githubusercontent.com/gibohan0715-gif/stash-zavier-config/main/rules/Global.yaml
+    match: https://raw.githubusercontent.com/gibohan0715-gif/egern-zavier-config/main/rules/Global.yaml
     policy: 国外
 - geoip:
     match: CN
