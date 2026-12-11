@@ -281,9 +281,34 @@ rules:
     policy: CN
 - default:
     policy: Global
-# 模块 (2026-11-23 他让加的两个小组件; 引用原作者链接, 不经过仓库)
+# 模块 (引用原作者链接, 不经过仓库; 2026-12-11 从他手机配置同步了下面 10 个)
 # Hark 订阅流量监控: 订阅链接不要写在这里, 在 Egern 模块设置里自己填 SUB1_URL
 modules:
+- url: https://kelee.one/Tool/Loon/Lpx/BlockAdvertisers.lpx
+  enabled: true
+- url: https://kelee.one/Tool/Loon/Lpx/Block_HTTPDNS.lpx
+  enabled: true
+- url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Egern-YouTube.yaml
+  enabled: true
+- url: http://script.hub/file/_start_/https://ddgksf2013.top/rewrite/XiaoHongShuAds.conf/_end_/XiaoHongShuAds.sgmodule?type=qx-rewrite&n=%E5%B0%8F%E7%BA%A2%E4%B9%A6%E5%8E%BB%E5%B9%BF%E5%91%8A%40ddgksf2013+%E5%8E%BB%E5%B9%BF%E5%91%8A%E5%8E%BB%E6%B0%B4%E5%8D%B0&headers=User-Agent:surge&del=true&jqEnabled=true&target=surge-module&category=ddgksf2013
+  enabled: true
+- url: http://script.hub/file/_start_/https://raw.githubusercontent.com/ddgksf2013/Rewrite/refs/heads/master/Html/General.conf/_end_/General.sgmodule?type=qx-rewrite&n=Google%E9%87%8D%E5%AE%9A%E5%90%91%E5%8A%9F%E8%83%BD%E5%A2%9E%E5%BC%BA%40DivineEngine+%E5%B0%86.cn%E9%87%8D%E5%AE%9A%E5%90%91%E8%87%B3.com&headers=User-Agent:surge&del=true&jqEnabled=true&target=surge-module&category=DivineEngine
+  enabled: true
+- name: 双周日历小组件
+  url: https://egern.pages.dev/modules/IBL3ND/module/CN_Cal.yaml
+  enabled: true
+- name: 天气·晴雨（透明版）
+  url: https://egern.pages.dev/modules/Aswoth/Egern--Widget/yaml/WeatherWdg-glass.yaml
+  compat_arguments:
+    weatherCity: 武进
+    widgetStyle: glass
+  enabled: true
+- url: https://ddgksf2013.top/module/ScriptHub.Egern.sgmodule
+  enabled: true
+- url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/surge-loon-to-egern.yaml
+  enabled: true
+- url: https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/config/Surge.sgmodule
+  enabled: true
 - name: 订阅流量监控（Hark 仪表盘版）
   url: https://raw.githubusercontent.com/zhaohantao1360-hash/Hark/main/sub-traffic-hark-v2.yaml
   enabled: true
