@@ -1,10 +1,11 @@
 # ChinaDNS — 中国大陆域名大合集 (DNS 转发专用, 合并生成, 不要手改)
 # 来源: MagicRule 中国相关规则集 (China/ChinaMedia/ChinaGame/ChinaIPTV/Apple/Microsoft/NetEase/NetEaseMusic)
-#      + 手写/派生列表 (ChinaAI 国产 AI .cn / ChineseTLD 中文顶级域 / Yuchu 予初服 / Haitun 海豚服 / 9527 9527服)
-#      + inline 后缀 (emby.alexzavier.ccwu.cc / rexnow.tv / cn)
+#      + 手写/派生列表 (ChinaAI 国产 AI .cn / ChineseTLD 中文顶级域)
+#      + inline 后缀 (cn)
+# 注意: Emby 三服 (Yuchu/Haitun/9527) 与 emby.alexzavier.ccwu.cc / rexnow.tv 已于 2026-12-10 按用户要求删除, 不再并入。
 # 注意: 腾讯/阿里/百度/抖音四个厂商列表不在这里, 它们各有自己的转发 (走自家 DNS);
 #      分流规则 (rules) 仍引用各自的原始规则集, 本文件只用于 dns.forward。
-# 生成时间: 2026-11-28, 合并方法见 weekly cron 的 re-derive 步骤。
+# 生成时间: 2026-12-11, 合并方法见 daily cron 的 re-derive 步骤 (v2: Emby 已剔除)。
 domain_set:
 - 00713915daab0be43def5c338c02c80b.dlied1.cdntips.net
 - 0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com
@@ -1564,7 +1565,6 @@ domain_suffix_set:
 - 12diasderegalosdeitunes.hn
 - 12diasderegalosdeitunes.pe
 - 12joursdecadeauxdeitunes.com
-- 13.yusen.cyou
 - 139.com
 - 13a.com
 - 160.com
@@ -1976,7 +1976,6 @@ domain_suffix_set:
 - a5.mzstatic.com
 - a767.dscg3.akamai.net
 - a9vg.com
-- aaa.yusen6.ccwu.cc
 - aaagradeheadphones.com
 - aadcloud.com
 - aadrm.cn
@@ -4836,12 +4835,6 @@ domain_suffix_set:
 - emagic.de
 - emarbox.com
 - emas-poc.com
-- emby.9ll.kdns.fr
-- emby.alexzavier.ccwu.cc
-- emby.barrybarry.top
-- emby.yusen.cc.cd
-- emby.yusen.us.ci
-- embya.yusen.cyou
 - emoi-cncdn.bing.com
 - emoriko.com
 - emr-volces.com
@@ -8310,6 +8303,7 @@ domain_suffix_set:
 - qingstor.com
 - qingting.fm
 - qingtingai.net
+- qingtingfm.com
 - qingtingtrip.com
 - qingzhouip.com
 - qiniu.com
@@ -8438,7 +8432,6 @@ domain_suffix_set:
 - researchkit.org
 - researchkit.tv
 - resset.com
-- rexnow.tv
 - rmbgame.net
 - rmwxgame.com
 - rnote.com

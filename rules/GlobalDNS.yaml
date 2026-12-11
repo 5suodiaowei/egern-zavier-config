@@ -2,7 +2,7 @@
 # 来源: MagicRule 国外相关规则集 (GlobalAI/SocialMediaGlobal/GlobalMedia/Global)
 #      + 手写列表 (Github.yaml / Apple_APNs)
 # 分流规则 (rules) 仍引用各自的原始规则集, 本文件只用于 dns.forward。
-# 生成时间: 2026-11-28, 合并方法见 weekly cron 的 re-derive 步骤。
+# 生成时间: 2026-12-11, 合并方法见 daily cron 的 re-derive 步骤 (v2: Emby 已剔除)。
 domain_set:
 - 3dna.nationbuilder.com
 - 44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
@@ -1391,8 +1391,6 @@ domain_set:
 - ntp6.ntp-servers.net
 - ntp7.ntp-servers.net
 - o.n1mp.org
-- o207216.ingest.sentry.io
-- o207216.ingest.us.sentry.io
 - oaos-resources.allstate.com
 - objects.hit.moe
 - ocsp.digicert.com
