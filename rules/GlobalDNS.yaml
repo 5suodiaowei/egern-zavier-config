@@ -27,11 +27,15 @@ domain_set:
 - ai.developer.meta.com
 - ai.youdao.com
 - aicloud-fe.ydstatic.com
+- aicode.clients.google.com
+- aicode.clients6.google.com
 - ajax.cat.net
 - ajax.microsoft.com
 - ak.sail-horizon.com
 - alcdn.msauth.net
+- alkalicore-pa.clients.google.com
 - alkalicore-pa.clients6.google.com
+- alkalimakersuite-pa.clients.google.com
 - alkalimakersuite-pa.clients6.google.com
 - analytics.vk.ru
 - analytics.welcomesoftware.com
@@ -39,6 +43,7 @@ domain_set:
 - anthropic.com.cdn.cloudflare.net
 - antigravity-pa.googleapis.com
 - antigravity.googleapis.com
+- antigravity.static.usercontent.goog
 - aod-dash-uk-live.akamaized.net
 - aod-hls-uk-live.akamaized.net
 - api-esp-ap.piano.io
@@ -2010,6 +2015,7 @@ domain_set:
 - web-sdk.eyefitu.com
 - webappassets.smartsheet.com
 - webcdn.17app.co
+- webchannel-alkalimakersuite-pa.clients.google.com
 - webchannel-alkalimakersuite-pa.clients6.google.com
 - webdist.data.apnic.net
 - webfonts.zoho.com
@@ -5771,6 +5777,7 @@ domain_suffix_set:
 - buycheapbeatsdreuk.com
 - buydrdrebeatbox.com
 - buyfast-paysmart.net
+- buygpt.pro
 - buyingfacebooklikes.com
 - buyitnow.com
 - buyitnow.net
@@ -17538,6 +17545,7 @@ domain_suffix_set:
 - qutebrowser.org
 - qwant.com
 - qwen.ai
+- qwen.com
 - qwenlm.ai
 - qysg.cc
 - qysg7.buzz
