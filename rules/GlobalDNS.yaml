@@ -2573,7 +2573,6 @@ domain_suffix_set:
 - 9xav.cc
 - 9xlove.xyz
 - 9zipai.net
-- 'False'
 - a-hentai.tv
 - a-msedge.net
 - a-normal-day.com
@@ -15980,6 +15979,7 @@ domain_suffix_set:
 - nlt-media.com
 - nmbmw.com
 - nmsl.website
+- 'no'
 - nodecdn.net
 - nodeget.com
 - nodeimage.com
