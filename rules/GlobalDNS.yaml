@@ -2,7 +2,7 @@
 # 来源: MagicRule 国外相关规则集 (GlobalAI/SocialMediaGlobal/GlobalMedia/Global)
 #      + 手写列表 (Github.yaml / Apple_APNs)
 # 分流规则 (rules) 仍引用各自的原始规则集, 本文件只用于 dns.forward。
-# 生成时间: 2026-12-11, 合并方法见 daily cron 的 re-derive 步骤 (v2: Emby 已剔除)。
+# 生成时间: 2026-12-16, 合并方法见 daily cron 的 re-derive 步骤 (v2: Emby 已剔除)。
 domain_set:
 - 3dna.nationbuilder.com
 - 44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
@@ -22,6 +22,7 @@ domain_set:
 - aff.equalweb.com
 - affportal.bhphoto.com
 - agb9r0ad.qllfkl.com
+- agent.xfyun.cn
 - ah-cdn.merge.dev
 - ahrefscomscreenshot-3b70.kxcdn.com
 - ai.developer.meta.com
@@ -763,6 +764,7 @@ domain_set:
 - connect.getflowbox.com
 - connect.nosto.com
 - consent.fmm.io
+- console.xfyun.cn
 - content.9gtb.com
 - content.any.run
 - content.arduino.cc
@@ -1283,6 +1285,11 @@ domain_set:
 - lzd-img-global.slatic.net
 - m-cdn.phonearena.com
 - m3u8.girigirilove.com
+- maas-api.cn-huabei-1.xf-yun.com
+- maas-coding-api.cn-huabei-1.xf-yun.com
+- maas-token-api-lac.xf-yun.com
+- maas-token-api.cn-huabei-1.xf-yun.com
+- maas.xfyun.cn
 - magic.scalar.com
 - mantisloader.mantis-awx.com
 - map.adsbexchange.com
@@ -1664,7 +1671,11 @@ domain_set:
 - sourcemaps.squarespace.net
 - sp.nba.com
 - sp.streamlabs.com
+- spark-api-open.xf-yun.com
+- spark-api.xf-yun.com
+- spark-openapi-n.cn-huabei-1.xf-yun.com
 - spcdn.incartupsell.com
+- sso.xfyun.cn
 - st-eu.dynamicyield.com
 - st-ok-pts.cdn-vk.ru
 - st-ok.cdn-vk.ru
@@ -2056,6 +2067,8 @@ domain_set:
 - www.pngmart.com
 - www.tbstat.com
 - www.typescriptlang.org
+- xingchen-api.xf-yun.com
+- xinghuo.xfyun.cn
 - y.yarn.co
 - yangzhi.app
 - yiyan.baidu.com
@@ -3109,6 +3122,7 @@ domain_suffix_set:
 - alexa.com
 - alexanderstreet.com
 - alfa.me
+- alfabank.sale
 - alforattv.net
 - alfredapp.com
 - algolia.net
@@ -20811,6 +20825,7 @@ domain_suffix_set:
 - underhentai.net
 - underlords.com
 - underwoodammo.com
+- undetectable.ai
 - unfiltered.news
 - ungh.cc
 - ungrounded.net
