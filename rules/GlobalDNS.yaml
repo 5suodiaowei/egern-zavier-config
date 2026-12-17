@@ -2,7 +2,7 @@
 # 来源: MagicRule 国外相关规则集 (GlobalAI/SocialMediaGlobal/GlobalMedia/Global)
 #      + 手写列表 (Github.yaml / Apple_APNs)
 # 分流规则 (rules) 仍引用各自的原始规则集, 本文件只用于 dns.forward。
-# 生成时间: 2026-12-16, 合并方法见 daily cron 的 re-derive 步骤 (v2: Emby 已剔除)。
+# 生成时间: 2026-12-17, 合并方法见 daily cron 的 re-derive 步骤 (v2: Emby 已剔除)。
 domain_set:
 - 3dna.nationbuilder.com
 - 44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
@@ -16435,6 +16435,7 @@ domain_suffix_set:
 - openai.org
 - openaiapi-site.azureedge.net
 - openaicom.imgix.net
+- openaifoundation.org
 - openaimerge.com
 - openamt.com
 - openapiplatform.com
@@ -19713,6 +19714,7 @@ domain_suffix_set:
 - t66y.com
 - t8cdn.com
 - taa-usa.org
+- tabbit.ai
 - tablesgenerator.com
 - tabnine.com
 - tabustudios.co
@@ -20202,6 +20204,7 @@ domain_suffix_set:
 - timestalks.com
 - timeweb.cloud
 - timeweb.com
+- timeweb.org
 - timeweb.tech
 - timewebcloud.kz
 - timi1.me
@@ -20612,6 +20615,7 @@ domain_suffix_set:
 - twaud.io
 - twavking.com
 - twblogger.com
+- twc1.net
 - twcomix.com
 - tweakadmin.com
 - tweakfilms.com

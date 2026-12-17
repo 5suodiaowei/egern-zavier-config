@@ -5,7 +5,7 @@
 # 注意: Emby 三服 (Yuchu/Haitun/9527) 与 emby.alexzavier.ccwu.cc / rexnow.tv 已于 2026-12-10 按用户要求删除, 不再并入。
 # 注意: 腾讯/阿里/百度/抖音四个厂商列表不在这里, 它们各有自己的转发 (走自家 DNS);
 #      分流规则 (rules) 仍引用各自的原始规则集, 本文件只用于 dns.forward。
-# 生成时间: 2026-12-16, 合并方法见 daily cron 的 re-derive 步骤 (v2: Emby 已剔除)。
+# 生成时间: 2026-12-17, 合并方法见 daily cron 的 re-derive 步骤 (v2: Emby 已剔除)。
 domain_set:
 - 00713915daab0be43def5c338c02c80b.dlied1.cdntips.net
 - 0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com
@@ -2627,6 +2627,7 @@ domain_suffix_set:
 - applysquare.com
 - applysquare.net
 - appmediagroup.com
+- appmiaoda.com
 - appracle.com
 - apps.apple.com
 - apps.mzstatic.com
@@ -7459,6 +7460,7 @@ domain_suffix_set:
 - mnc015.mcc460.pub.3gppnetwork.org
 - mncmsidlab1.cn
 - mndqlib.net
+- moark.com
 - mob.com
 - mobike.com
 - mobileme.dk
@@ -8949,6 +8951,7 @@ domain_suffix_set:
 - t1y5.com
 - t8tms.com
 - t9tms.com
+- tabbit.com
 - tacool.com
 - tadu.com
 - taichuan.com
