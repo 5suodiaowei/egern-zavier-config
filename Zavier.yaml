@@ -155,8 +155,8 @@ policy_groups:
     type: select
     urls:
     - http://your-service-provider
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Quantumult_X.png
     hidden: false
-    icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Proxy.png
 - select:
     name: Global
     policies:
@@ -167,7 +167,7 @@ policy_groups:
     - KR
     - SG
     - TW
-    icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Proxy.png
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Global.png
 - select:
     name: CN
     policies:
@@ -179,14 +179,14 @@ policy_groups:
     - SG
     - TW
     icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/China.png
-- auto_test:
+- select:
     name: US
     policies:
     - Subscription
     flatten: true
     filter: (?i)美|🇺🇸|美国|US|States|American
-    tolerance: 0
     icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/United_States.png
+    hidden: false
 - auto_test:
     name: HK
     policies:
@@ -228,11 +228,28 @@ policy_groups:
     tolerance: 0
     icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Taiwan.png
 - select:
+    name: Google
+    policies:
+    - Subscription
+    flatten: true
+    filter: (?i)美|🇺🇸|美国|US|States|American
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Google_Search.png
+    hidden: false
+- select:
+    name: Twitter
+    policies:
+    - Subscription
+    flatten: true
+    filter: (?i)美|🇺🇸|美国|US|States|American
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Twitter.png
+    hidden: false
+- select:
     name: ApplePush
     policies:
     - Global
     - DIRECT
     icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Apple.png
+    hidden: true
 rules:
 - rule_set:
     match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/AdvertisingLite.yaml
@@ -250,12 +267,18 @@ rules:
 - domain:
     match: api.github.com
     policy: CN
+    disabled: true
 - rule_set:
     match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/Github.yaml
     policy: Global
 - rule_set:
     match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/Google.yaml
-    policy: Global
+    policy: Google
+    disabled: false
+- rule_set:
+    match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/Twitter.yaml
+    policy: Twitter
+    disabled: false
 - rule_set:
     match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/Microsoft.yaml
     policy: CN
@@ -348,4 +371,6 @@ modules:
   enabled: true
 - name: IP 纯净度
   url: https://raw.githubusercontent.com/vfelix7/rule_module_script/refs/heads/master/egern/module/IP_Purity_Widget.yaml
+  env:
+    POLICY: Global
   enabled: true
