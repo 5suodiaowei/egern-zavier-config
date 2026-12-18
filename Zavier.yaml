@@ -149,16 +149,6 @@ real_ip_domains:
 - '*.prod.cloud.netflix.com'
 - appboot.netflix.com
 - '*-appboot.netflix.com'
-- '*.google.com'
-- '*.youtube.com'
-- '*.googlevideo.com'
-- '*.ytimg.com'
-- '*.gstatic.com'
-- '*.googleapis.com'
-- '*.gmail.com'
-- '*.twitter.com'
-- '*.x.com'
-- '*.twimg.com'
 policy_groups:
 - external:
     name: Subscription
