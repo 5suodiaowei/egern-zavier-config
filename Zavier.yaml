@@ -244,6 +244,14 @@ policy_groups:
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Twitter.png
     hidden: false
 - select:
+    name: Telegram
+    policies:
+    - Subscription
+    flatten: true
+    filter: (?i)美|🇺🇸|美国|US|States|American
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram.png
+    hidden: false
+- select:
     name: ApplePush
     policies:
     - Global
@@ -278,6 +286,10 @@ rules:
 - rule_set:
     match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/Twitter.yaml
     policy: Twitter
+    disabled: false
+- rule_set:
+    match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/Telegram.yaml
+    policy: Telegram
     disabled: false
 - rule_set:
     match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/Microsoft.yaml
