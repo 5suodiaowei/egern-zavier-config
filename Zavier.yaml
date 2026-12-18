@@ -254,6 +254,9 @@ rules:
     match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/Github.yaml
     policy: Global
 - rule_set:
+    match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/Google.yaml
+    policy: Global
+- rule_set:
     match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/Microsoft.yaml
     policy: CN
 - rule_set:
