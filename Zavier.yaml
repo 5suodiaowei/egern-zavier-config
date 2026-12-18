@@ -247,8 +247,12 @@ policy_groups:
     name: Telegram
     policies:
     - Subscription
-    flatten: true
-    filter: (?i)美|🇺🇸|美国|US|States|American|港|🇭🇰|Hong Kong|HK|日|🇯🇵|Japan|JP|新|🇸🇬|Singapore|SG|台|🇹🇼|Taiwan|TW|韩|🇰🇷|Korea|KR
+    - US
+    - HK
+    - JP
+    - KR
+    - SG
+    - TW
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram.png
     hidden: false
 - select:
