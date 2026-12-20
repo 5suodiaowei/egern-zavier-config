@@ -361,10 +361,24 @@ modules:
   enabled: true
 - url: https://kelee.one/Tool/Loon/Lpx/Block_HTTPDNS.lpx
   enabled: true
+- name: Google
+  url: https://egern.pages.dev/modules/fmz200/wool_scripts/Loon/plugin/split/partG/Google.yaml
+  enabled: true
+- url: https://raw.githubusercontent.com/NobyDa/Script/master/Surge/Module/GoogleCAPTCHA.sgmodule
+  compat_arguments:
+    策略正则: Google
+  enabled: false
+- url: https://github.com/BiliUniverse/ADBlock/releases/latest/download/BiliBili.ADBlock.sgmodule
+  enabled: true
 - url: https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Egern-YouTube.yaml
   enabled: true
 - url: http://script.hub/file/_start_/https://ddgksf2013.top/rewrite/XiaoHongShuAds.conf/_end_/XiaoHongShuAds.sgmodule?type=qx-rewrite&n=%E5%B0%8F%E7%BA%A2%E4%B9%A6%E5%8E%BB%E5%B9%BF%E5%91%8A%40ddgksf2013+%E5%8E%BB%E5%B9%BF%E5%91%8A%E5%8E%BB%E6%B0%B4%E5%8D%B0&headers=User-Agent:surge&del=true&jqEnabled=true&target=surge-module&category=ddgksf2013
   enabled: true
+- url: https://kelee.one/Tool/Loon/Lpx/Google.lpx
+  enabled: true
+- name: Google 中国域名重定向
+  url: https://egern.pages.dev/modules/egernhub/egern-hub/google-redirect.yaml
+  enabled: false
 - url: http://script.hub/file/_start_/https://raw.githubusercontent.com/ddgksf2013/Rewrite/refs/heads/master/Html/General.conf/_end_/General.sgmodule?type=qx-rewrite&n=Google%E9%87%8D%E5%AE%9A%E5%90%91%E5%8A%9F%E8%83%BD%E5%A2%9E%E5%BC%BA%40DivineEngine+%E5%B0%86.cn%E9%87%8D%E5%AE%9A%E5%90%91%E8%87%B3.com&headers=User-Agent:surge&del=true&jqEnabled=true&target=surge-module&category=DivineEngine
   enabled: true
 - name: 双周日历小组件
