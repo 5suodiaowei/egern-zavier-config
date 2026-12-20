@@ -1991,6 +1991,7 @@ domain_set:
 - vectorified.com
 - vice-prod.sdiapi.com
 - video-meta.humix.com
+- video-thumbnail2.fc2.com
 - video.cdnbye.com
 - videos-f.jwpsrv.com
 - videos.elephas.app
@@ -23394,7 +23395,6 @@ domain_wildcard_set:
 - uploads-*.insided.com
 - v.rn???.xyz
 - video*.cloudokyo.cloud
-- video-thumbnail2.fc2.com
 - video-thumbnail?.liaoningmovie.net
 - video?-thumbnail?.fc2.com
 - video?-thumbnail?.liaoningmovie.net
