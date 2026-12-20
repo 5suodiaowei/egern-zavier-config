@@ -81,20 +81,20 @@ dns:
       value: DouYin
       disabled: false
   - proxy_rule_set:
-      match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/ChinaDNS.yaml
-      value: CN DNS
-      disabled: false
-  - proxy_rule_set:
-      match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/ChinaMaxNoIP.yaml
-      value: CN DNS
-      disabled: false
-  - proxy_rule_set:
       match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/Google.yaml
       value: Google DNS
       disabled: false
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/Cloudflare.yaml
       value: Cloudflare DNS
+      disabled: false
+  - proxy_rule_set:
+      match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/ChinaDNS.yaml
+      value: CN DNS
+      disabled: false
+  - proxy_rule_set:
+      match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/ChinaMaxNoIP.yaml
+      value: CN DNS
       disabled: false
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/GlobalDNS.yaml
