@@ -263,6 +263,10 @@ policy_groups:
     icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Apple.png
     hidden: true
 rules:
+- domain:
+    match: o4505782787964928.ingest.sentry.io
+    policy: REJECT
+    disabled: false
 - rule_set:
     match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/AdvertisingLite.yaml
     policy: REJECT
@@ -380,7 +384,7 @@ modules:
   url: https://egern.pages.dev/modules/egernhub/egern-hub/google-redirect.yaml
   enabled: false
 - url: http://script.hub/file/_start_/https://raw.githubusercontent.com/ddgksf2013/Rewrite/refs/heads/master/Html/General.conf/_end_/General.sgmodule?type=qx-rewrite&n=Google%E9%87%8D%E5%AE%9A%E5%90%91%E5%8A%9F%E8%83%BD%E5%A2%9E%E5%BC%BA%40DivineEngine+%E5%B0%86.cn%E9%87%8D%E5%AE%9A%E5%90%91%E8%87%B3.com&headers=User-Agent:surge&del=true&jqEnabled=true&target=surge-module&category=DivineEngine
-  enabled: true
+  enabled: false
 - name: 双周日历小组件
   url: https://egern.pages.dev/modules/IBL3ND/module/CN_Cal.yaml
   enabled: true
@@ -402,5 +406,5 @@ modules:
 - name: IP 纯净度
   url: https://raw.githubusercontent.com/vfelix7/rule_module_script/refs/heads/master/egern/module/IP_Purity_Widget.yaml
   env:
-    POLICY: Global
+    POLICY: Google
   enabled: true
