@@ -14,7 +14,11 @@ domain_suffix_set:
   - bcelive.com
   - bdimg.com
   - bdstatic.com
+  - duapps.com
+  - ecombdapi.com
+  - ecombdimg.com
   - ecombdstatic.com
+  - ecombdvod.com
   - hao123.com
   - hao123img.com
   - iqiyi.com
@@ -27,3 +31,4 @@ domain_suffix_set:
   - taihe.com
   - tieba.com
   - tiebaimg.com
+

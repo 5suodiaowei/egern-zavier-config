@@ -29,6 +29,7 @@ domain_suffix_set:
   - bytedns7.com
   - bytednsdoc.com
   - byteimg.com
+  - byteimgc.com
   - byteplus-api-test.com
   - byteplus.com
   - byteplusapi-test.com
@@ -190,3 +191,4 @@ domain_suffix_set:
   - xiguashipin.net
   - xiguavideo.net
   - xingtu.cn
+

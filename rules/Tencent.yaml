@@ -7,6 +7,9 @@ domain_suffix_set:
   - cncqcloud.com
   - dnspod.cn
   - dnspod.com
+  - dnspod.mobi
+  - dnspod.net
+  - dnspod.org
   - gaapqcloud.com
   - govqcloud.com
   - gtimg.com
@@ -105,6 +108,8 @@ domain_suffix_set:
   - voovmeeting.com
   - wechat.com
   - wegame.com
+  - wegamedeveloper.com
+  - wegameplus.com
   - weixin.com
   - weixin.qq.com
   - weixinbridge.com
@@ -112,3 +117,4 @@ domain_suffix_set:
   - weixinsxy.com
   - weiyun.com
   - wx.qq.com
+
