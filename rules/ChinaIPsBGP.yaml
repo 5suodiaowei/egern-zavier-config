@@ -1,7 +1,7 @@
 # NAME: ChinaIPsBGP
 # AUTHOR: misakaio
 # REPO: https://github.com/misakaio/chnroutes2
-# UPDATED: 2026-12-19 01:00:03
+# UPDATED: 2026-12-21 01:00:04
 no_resolve: true
 ip_cidr_set:
   - 1.1.8.0/24
@@ -3602,7 +3602,6 @@ ip_cidr_set:
   - 45.254.8.0/22
   - 45.40.192.0/18
   - 45.61.200.0/23
-  - 45.61.226.0/24
   - 45.65.20.0/22
   - 45.67.223.0/24
   - 45.81.34.0/24
