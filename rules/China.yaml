@@ -1,7 +1,7 @@
 # NAME: China
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-19 06:14:58
+# UPDATED: 2026-12-23 21:37:49
 no_resolve: true
 domain_set:
   - "api.blipsandchitz.me"
@@ -356,6 +356,7 @@ domain_suffix_set:
   - "71acg.com"
   - "71acg.net"
   - "71edge.com"
+  - "71edge.net"
   - "71shi.net"
   - "7230.com"
   - "72byte.com"
@@ -2210,6 +2211,8 @@ domain_suffix_set:
   - "fir.im"
   - "fixdown.com"
   - "fjsen.com"
+  - "flashcat.cloud"
+  - "flashduty.com"
   - "fliggy.com"
   - "flxdns.com"
   - "fly-airchina.com"
@@ -4919,6 +4922,7 @@ domain_suffix_set:
   - "steamchina.com"
   - "steampp.net"
   - "steamserver.net"
+  - "stepfun.com"
   - "stkfanli.com"
   - "sto-express.com"
   - "stockstar.com"
@@ -5431,6 +5435,7 @@ domain_suffix_set:
   - "unisdigital.com"
   - "unisemicon.com"
   - "unisoc.com"
+  - "unisound.com"
   - "unispc.com"
   - "uniswdc.com"
   - "uoj.ac"
@@ -6967,6 +6972,7 @@ ip_cidr_set:
   - "103.238.98.0/24"
   - "103.239.152.0/22"
   - "103.239.192.0/22"
+  - "103.239.204.0/23"
   - "103.239.244.0/22"
   - "103.239.68.0/22"
   - "103.24.116.0/22"
@@ -8374,6 +8380,12 @@ ip_cidr_set:
   - "132.237.134.0/24"
   - "133.226.32.0/20"
   - "134.175.0.0/16"
+  - "138.113.127.0/24"
+  - "138.113.30.0/24"
+  - "138.113.40.0/24"
+  - "138.113.59.0/24"
+  - "138.113.94.0/24"
+  - "138.113.96.0/22"
   - "138.252.72.0/23"
   - "139.129.0.0/16"
   - "139.148.0.0/16"
@@ -8530,6 +8542,7 @@ ip_cidr_set:
   - "157.148.0.0/16"
   - "157.156.0.0/16"
   - "157.18.0.0/16"
+  - "157.185.138.0/24"
   - "157.255.0.0/16"
   - "157.61.0.0/16"
   - "158.140.255.0/24"
@@ -10014,6 +10027,8 @@ ip_cidr_set:
   - "43.255.184.0/22"
   - "43.255.200.0/22"
   - "43.255.224.0/22"
+  - "43.255.229.0/24"
+  - "43.255.230.0/23"
   - "43.255.68.0/22"
   - "43.255.84.0/22"
   - "43.255.96.0/22"
