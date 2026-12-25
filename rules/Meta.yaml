@@ -1,5 +1,5 @@
 # NAME: Meta
-# 来源: v2fly/domain-list-community meta(facebook/facebook-dev/instagram/messenger/meta-ai/oculus/threads/whatsapp) + blackmatrix7 Facebook/Instagram/Whatsapp/Threads 合并去重, v2fly @ads 纯广告域名已剔, 手工保留 muse.ai
+# 来源: v2fly/domain-list-community meta(facebook/facebook-dev/instagram/messenger/meta-ai/oculus/threads/whatsapp) + blackmatrix7 Facebook/Instagram/Whatsapp/Threads 合并去重, v2fly @ads 纯广告域名已剔; muse.ai 不在本集 (2026-12-25 爸爸定单独走订阅, 见 rules/Claude.yaml), 同步重建时不要加回
 # 生成: 2026-12-25
 no_resolve: true
 domain_suffix_set:
@@ -483,7 +483,6 @@ domain_suffix_set:
   - midentsolutions.com
   - mobilefacebook.com
   - moneywithfacebook.com
-  - muse.ai
   - myfbfans.com
   - nbabot.net
   - newsfeed.com
