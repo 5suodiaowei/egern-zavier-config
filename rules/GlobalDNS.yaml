@@ -2,7 +2,7 @@
 # 来源: MagicRule 国外相关规则集 (GlobalAI/SocialMediaGlobal/GlobalMedia/Global)
 #      + 手写列表 (Github.yaml / Apple_APNs)
 # 分流规则 (rules) 仍引用各自的原始规则集, 本文件只用于 dns.forward。
-# 生成时间: 2026-12-24, 合并方法见 daily cron 的 re-derive 步骤 (v2: Emby 已剔除)。
+# 生成时间: 2026-12-25, 合并方法见 daily cron 的 re-derive 步骤 (v2: Emby 已剔除)。
 domain_set:
 - 3dna.nationbuilder.com
 - 44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
@@ -43,6 +43,8 @@ domain_set:
 - alkalicore-pa.clients6.google.com
 - alkalimakersuite-pa.clients.google.com
 - alkalimakersuite-pa.clients6.google.com
+- alkalimakersuiteapplets.pa.clients.google.com
+- alkalimakersuiteapplets.pa.clients6.google.com
 - analytics.vk.ru
 - analytics.welcomesoftware.com
 - anthropic-com.ghost.io
@@ -70,7 +72,6 @@ domain_set:
 - api.msn.com
 - api.qrserver.com
 - api.simplesvg.com
-- api.statsig.com
 - api.unisvg.com
 - api.viu.now.com
 - api.weather.com
@@ -762,7 +763,6 @@ domain_set:
 - cisco.evergage.com
 - clawhub.com
 - clickup.marketlinc.com
-- client-api.arkoselabs.com
 - client-telemetry.us-east-1.amazonaws.com
 - cloudaicompanion.googleapis.com
 - cloudfront.barilliance.com
@@ -1305,7 +1305,6 @@ domain_set:
 - js.qualified.com
 - js.recurly.com
 - js.smile.io
-- js.stripe.com
 - js.txxx.tube
 - js.upload.io
 - js.upscope.io
@@ -1479,10 +1478,6 @@ domain_set:
 - ntp6.ntp-servers.net
 - ntp7.ntp-servers.net
 - o.n1mp.org
-- o207216.ingest.sentry.io
-- o207216.ingest.us.sentry.io
-- o33249.ingest.sentry.io
-- o33249.ingest.us.sentry.io
 - oaos-resources.allstate.com
 - objects.hit.moe
 - ocsp.digicert.com
@@ -1586,7 +1581,6 @@ domain_set:
 - production-copilot-host-westus3.webpubsub.azure.com
 - production-copilot-host.webpubsub.azure.com
 - production-openaicom-storage.azureedge.net
-- prompt-to-audio.lovable.app
 - proxy.beyondwords.io
 - proxy.csidetm.com
 - public-assets.typeform.com
