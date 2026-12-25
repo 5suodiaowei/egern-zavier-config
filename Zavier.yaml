@@ -89,6 +89,10 @@ dns:
       value: Cloudflare DNS
       disabled: false
   - proxy_rule_set:
+      match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/Meta.yaml
+      value: Global DNS
+      disabled: false
+  - proxy_rule_set:
       match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/ChinaDNS.yaml
       value: CN DNS
       disabled: false
@@ -244,6 +248,14 @@ policy_groups:
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Twitter.png
     hidden: false
 - select:
+    name: Meta
+    policies:
+    - Subscription
+    flatten: true
+    filter: (?i)美|🇺🇸|美国|US|States|American
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Facebook.png
+    hidden: false
+- select:
     name: Telegram
     policies:
     - Subscription
@@ -294,6 +306,10 @@ rules:
 - rule_set:
     match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/Twitter.yaml
     policy: Twitter
+    disabled: false
+- rule_set:
+    match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/Meta.yaml
+    policy: Meta
     disabled: false
 - rule_set:
     match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/Telegram.yaml
