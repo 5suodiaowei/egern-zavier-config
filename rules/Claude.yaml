@@ -1,6 +1,8 @@
 # NAME: Muse
-# 来源: 手工集, 2026-12-25 爸爸定 muse.ai 单独走订阅美国节点 (UR 家宽出口 IP 中途变化会触发 Muse 地区锁), Meta 其他域名留 Meta 组走 UR; 本集不自动刷新, 不要往里加 muse.ai 之外的域名
+# 来源: 手工集, 2026-12-25 爸爸定 Muse 本体全走订阅美国节点 (UR 家宽出口 IP 中途变化会触发 Muse 地区锁), Meta 其他域名留 Meta 组走 UR; 三域名 muse.ai / hatch-api.meta.ai (手机端取设备凭据 API) / metaaivm.com (聊天 WebSocket 传输) 来源为第三方非官方 SDK (wong2/muse-client 与 muse-gateway) 公开说明; 本集不自动刷新, 不要猜测添加这三域名之外的域名
 # 生成: 2026-12-25
 no_resolve: true
 domain_suffix_set:
+  - hatch-api.meta.ai
+  - metaaivm.com
   - muse.ai
