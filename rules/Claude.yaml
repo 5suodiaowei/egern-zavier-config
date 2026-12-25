@@ -1,5 +1,5 @@
 # NAME: Muse
-# 来源: 手工集, 2026-12-25 爸爸定 Muse 本体全走订阅美国节点 (UR 家宽出口 IP 中途变化会触发 Muse 地区锁), Meta 其他域名留 Meta 组走 UR; 四域名 muse.ai / hatch-api.meta.ai (手机端取设备凭据 API) / metaaivm.com (聊天 WebSocket 传输) / auth.meta.com (注册登录引导, 只加这个主机不加整个 meta.com) 来源为第三方非官方 SDK 与协议说明 (wong2/muse-client、muse-gateway、muse-protocol) 公开转述; 媒体 fbcdn/scontent 按爸爸决定留 Meta 组, 推送走 ApplePush 组; 本集不自动刷新, 不要猜测添加这四域名之外的域名
+# 来源: 手工集, 2026-12-25 爸爸定 Muse 本体全走订阅美国节点 (UR 家宽出口 IP 中途变化会触发 Muse 地区锁), Meta 其他域名留 Meta 组走 UR; 六条后缀 muse.ai / hatch-api.meta.ai (手机端取设备凭据 API) / metaaivm.com (聊天 WebSocket 传输) / auth.meta.com (注册登录引导, 只加这个主机不加整个 meta.com) / shortwave.meta.ai 与 shortwave.facebook.com (语音听写 ASR, 只加主机不加整个 meta.ai/facebook.com; 前者见 muse-cli PROTOCOL.md 逆向网页版实测, 后者见另一 Muse Code 项目同类端点, 个人版 App 用哪个未证实, 两主机都加防漏); 其余来源为第三方非官方 SDK 与协议说明 (wong2/muse-client、muse-gateway、muse-protocol) 公开转述, Meta 官方 facebookincubator/muse-gadget-sdk 白名单生产主机只有 api.muse.ai、hatch-api.meta.ai、hatch.metaaivm.com 三个; 媒体 fbcdn/scontent 按爸爸决定留 Meta 组, 推送走 ApplePush 组; 本集不自动刷新, 不要猜测添加这六条之外的域名
 # 生成: 2026-12-25
 no_resolve: true
 domain_suffix_set:
@@ -7,3 +7,5 @@ domain_suffix_set:
   - hatch-api.meta.ai
   - metaaivm.com
   - muse.ai
+  - shortwave.facebook.com
+  - shortwave.meta.ai
