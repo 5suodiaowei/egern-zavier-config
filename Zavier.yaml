@@ -93,6 +93,10 @@ dns:
       value: Global DNS
       disabled: false
   - proxy_rule_set:
+      match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/Github.yaml
+      value: Global DNS
+      disabled: false
+  - proxy_rule_set:
       match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/ChinaDNS.yaml
       value: CN DNS
       disabled: false
