@@ -1,7 +1,7 @@
 # NAME: China
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-26 12:16:15
+# UPDATED: 2026-12-27 02:42:53
 no_resolve: true
 domain_set:
   - "api.blipsandchitz.me"
@@ -4904,6 +4904,7 @@ domain_suffix_set:
   - "sslibrary.com"
   - "sspai.com"
   - "ssports.com"
+  - "ssrcdn.com"
   - "stage1st.com"
   - "starbaby.cc"
   - "starbaby.com"

@@ -2,7 +2,7 @@
 # 来源: MagicRule 国外相关规则集 (GlobalAI/SocialMediaGlobal/GlobalMedia/Global)
 #      + 手写列表 (Github.yaml / Apple_APNs)
 # 分流规则 (rules) 仍引用各自的原始规则集, 本文件只用于 dns.forward。
-# 生成时间: 2026-12-27, 合并方法见 daily cron 的 re-derive 步骤 (v2: Emby 已剔除)。
+# 生成时间: 2026-12-28, 合并方法见 daily cron 的 re-derive 步骤 (v2: Emby 已剔除)。
 domain_set:
 - 3dna.nationbuilder.com
 - 44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
@@ -37,6 +37,7 @@ domain_set:
 - aigc.s3.amazonaws.com
 - aip.baidubce.com
 - aisandbox-pa-webchannel.clients6.google.com
+- aisandbox-pa.googleapis.com
 - ajax.cat.net
 - ajax.microsoft.com
 - ak.sail-horizon.com
@@ -518,6 +519,7 @@ domain_set:
 - cdn.jetboost.io
 - cdn.jetphotos.com
 - cdn.jitbit.com
+- cdn.jjdsn.site
 - cdn.joincommunity.xyz
 - cdn.joinhoney.com
 - cdn.jolipage.co
@@ -1020,6 +1022,7 @@ domain_set:
 - gateway.bingviz.microsoftapp.net
 - geller-pa.googleapis.com
 - geminiweb-pa.clients.google.com
+- generativelanguage.googleapis.com
 - genesis-cdn.ff.com
 - geoip-js.com
 - geojson.io
@@ -1221,6 +1224,7 @@ domain_set:
 - img.fastcybers.com
 - img.foresightnews.pro
 - img.fzf404.art
+- img.gurenla.com
 - img.hellofresh.com
 - img.helpnetsecurity.com
 - img.ifunny.co
@@ -1398,6 +1402,7 @@ domain_set:
 - media.graphassets.com
 - media.hachyderm.io
 - media.invisioncic.com
+- media.jewelfeed.com
 - media.karousell.com
 - media.kit.com
 - media.letsdeel.com
@@ -2234,6 +2239,7 @@ domain_set:
 - www.pngmart.com
 - www.tbstat.com
 - www.typescriptlang.org
+- wwwfile.realtek.com
 - xingchen-api.xf-yun.com
 - xinghuo.xfyun.cn
 - y.yarn.co
@@ -3572,6 +3578,7 @@ domain_suffix_set:
 - ankiweb.net
 - annamilk.com
 - annas-archive.org
+- anntw.com
 - annualpelvicexam.com
 - annualreviews.org
 - anobii.com
@@ -4011,6 +4018,7 @@ domain_suffix_set:
 - asianxxxvideos.cc
 - asiaone.com
 - asiasociety.org
+- asiatimes.com
 - asjmapihost.cc
 - ask.com
 - askdiandian.com
@@ -5085,6 +5093,7 @@ domain_suffix_set:
 - bftuvip.com
 - bfzypic.com
 - bg
+- bgbstatic.com
 - bgicdn.com
 - bgm.tv
 - bgme.me
@@ -6568,6 +6577,7 @@ domain_suffix_set:
 - chess.com
 - chesscomfiles.com
 - chhongbi.org
+- chiangraitimes.com
 - chianxv.buzz
 - chicagolandbmw.com
 - chicksonblackdicks.com
@@ -8664,6 +8674,7 @@ domain_suffix_set:
 - elevenlabs.io
 - elevenlabsusercontent.com
 - elevenmusic.io
+- elfsightcdn.com
 - elgaronline.com
 - elgoog.im
 - elifesciences.org
@@ -11002,6 +11013,7 @@ domain_suffix_set:
 - guifw.xyz
 - guishan.org
 - gumroad.com
+- gunosy.com
 - gunsamerica.com
 - guo.media
 - guochantube.com
@@ -12039,6 +12051,7 @@ domain_suffix_set:
 - i-book.net
 - i-cable.com
 - i-cablecomm.com
+- i-meihua.com
 - i-o-u.info
 - i-scmp.com
 - i.optimole.com
@@ -13000,6 +13013,7 @@ domain_suffix_set:
 - iyouport.com
 - iyouport.org
 - izmirautodeskegitimleri.com
+- j-cast.com
 - j.mp
 - j2objc.org
 - jabcomix.com
@@ -15990,6 +16004,7 @@ domain_suffix_set:
 - newpppp.com
 - newrelic.com
 - newrepublic.com
+- news.livedoor.com
 - news18.com
 - news24.com
 - newsamerica.com
@@ -16006,6 +16021,7 @@ domain_suffix_set:
 - newsmax.com
 - newsmaxtv.com
 - newsnowfox.com
+- newspicks.com
 - newssyndication.com
 - newstamago.com
 - newstapa.org
@@ -16094,6 +16110,7 @@ domain_suffix_set:
 - niconico.com
 - nicoseiga.jp
 - nicovideo.jp
+- nifty.com
 - night.livedoor.biz
 - nights.fun
 - nightswatch.top
@@ -19301,6 +19318,7 @@ domain_suffix_set:
 - slinginternational.com
 - slobodnaevropa.mk
 - slotbitches.com
+- slownews.com
 - slutload.com
 - slutmoonbeam.com
 - sluts.xyz
@@ -19326,6 +19344,7 @@ domain_suffix_set:
 - smartmailcloud.com
 - smartmediarep.com
 - smartnastran.com
+- smartnews.com
 - smartone.com
 - smartoneholdings.com
 - smartonerobotics.com
@@ -20303,9 +20322,12 @@ domain_suffix_set:
 - thai69.com
 - thaichix.com
 - thaicuties.com
+- thaiexaminer.com
 - thaigirls.net
 - thaigirls100.net
 - thaiheadlines.com
+- thaipbsworld.com
+- thaipublica.org
 - thanksloyalty.com
 - thawte.com
 - thdh.cc
