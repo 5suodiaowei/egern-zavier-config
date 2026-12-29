@@ -1,7 +1,7 @@
 # NAME: China
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-27 02:42:53
+# UPDATED: 2026-12-28 04:31:56
 no_resolve: true
 domain_set:
   - "api.blipsandchitz.me"
@@ -67,8 +67,10 @@ domain_suffix_set:
   - "123624.com"
   - "123641.com"
   - "12365auto.com"
+  - "123684.com"
   - "123842.com"
   - "123860.com"
+  - "123865.com"
   - "123912.com"
   - "123952.com"
   - "123957.com"
@@ -674,6 +676,7 @@ domain_suffix_set:
   - "appeeres.com"
   - "appinn.com"
   - "appjiagu.com"
+  - "appldnld.g.aaplimg.com"
   - "applogcdn.com"
   - "applysquare.com"
   - "applysquare.net"
@@ -1228,6 +1231,7 @@ domain_suffix_set:
   - "cdntips.net"
   - "cdrcb.com"
   - "cdrcbank.com"
+  - "cds-cdn.v.aaplimg.com"
   - "cdut.top"
   - "ceair.com"
   - "cebbank.com"
@@ -1930,6 +1934,7 @@ domain_suffix_set:
   - "douyuscdn.com"
   - "douyutv.com"
   - "downcc.com"
+  - "download.windowsupdate.com"
   - "downxia.com"
   - "downyi.com"
   - "dpfile.com"
@@ -2980,6 +2985,7 @@ domain_suffix_set:
   - "intsig.com"
   - "intsig.net"
   - "ioppo.net"
+  - "iosapps.itunes.g.aaplimg.com"
   - "iot-tencent.com"
   - "iotronic.tech"
   - "ip138.com"
@@ -4254,6 +4260,7 @@ domain_suffix_set:
   - "osbdf.com"
   - "oschina.net"
   - "oshwhub.com"
+  - "osxapps.itunes.g.aaplimg.com"
   - "ottcn.com"
   - "oupeng.com"
   - "ourbits.club"
@@ -4957,6 +4964,7 @@ domain_suffix_set:
   - "suu-fun.com"
   - "suufun.com"
   - "suzuki-china.com"
+  - "swcdn.g.aaplimg.com"
   - "swhysc.com"
   - "swsmu.com"
   - "sxcxldjy.com"

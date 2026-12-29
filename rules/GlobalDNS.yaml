@@ -2,7 +2,7 @@
 # 来源: MagicRule 国外相关规则集 (GlobalAI/SocialMediaGlobal/GlobalMedia/Global)
 #      + 手写列表 (Github.yaml / Apple_APNs)
 # 分流规则 (rules) 仍引用各自的原始规则集, 本文件只用于 dns.forward。
-# 生成时间: 2026-12-28, 合并方法见 daily cron 的 re-derive 步骤 (v2: Emby 已剔除)。
+# 生成时间: 2026-12-29, 合并方法见 daily cron 的 re-derive 步骤 (v2: Emby 已剔除)。
 domain_set:
 - 3dna.nationbuilder.com
 - 44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
@@ -32,12 +32,9 @@ domain_set:
 - aicloud-fe.ydstatic.com
 - aicode.clients.google.com
 - aicode.clients6.google.com
-- aicode.googleapis.com
-- aida.googleapis.com
 - aigc.s3.amazonaws.com
 - aip.baidubce.com
 - aisandbox-pa-webchannel.clients6.google.com
-- aisandbox-pa.googleapis.com
 - ajax.cat.net
 - ajax.microsoft.com
 - ak.sail-horizon.com
@@ -1020,9 +1017,7 @@ domain_set:
 - gannett-cdn.ex.co
 - gateway.bingviz.microsoft.net
 - gateway.bingviz.microsoftapp.net
-- geller-pa.googleapis.com
 - geminiweb-pa.clients.google.com
-- generativelanguage.googleapis.com
 - genesis-cdn.ff.com
 - geoip-js.com
 - geojson.io
@@ -1327,7 +1322,6 @@ domain_set:
 - kieai.redpandaai.co
 - kktv-theater.kk.stream
 - ktpx.amazon.com
-- labstailwind.pa.googleapis.com
 - learn-attachment.microsoft.com
 - lecontent.sololearn.com
 - legacy-us-images.foundryco.app
@@ -1581,7 +1575,6 @@ domain_set:
 - prettier.io
 - previews.fleek.co
 - pro2-ui-assets-s3-fy.myportfolio.com
-- proactivebackend-pa.googleapis.com
 - prod-images.rippling.com
 - prod.addictinggames.com
 - production-copilot-host-austriaeast.webpubsub.azure.com
@@ -1639,7 +1632,6 @@ domain_set:
 - resources.whatwg.org
 - rest.happierleads.com
 - reviews-badge.capterra.com
-- robinfrontend-pa.googleapis.com
 - rs-cdn.splashtop.com
 - rsms.me
 - rss.4040940.xyz
@@ -1976,6 +1968,7 @@ domain_set:
 - stats.vk-portal.net
 - stbff.newfold.com
 - stimg.sooplive.com
+- stitch.googleapis.com
 - storage.courtlistener.com
 - storage.deepin.org
 - storage.googleapis.com
@@ -19827,6 +19820,7 @@ domain_suffix_set:
 - stileproject.com
 - stimorolsex.com
 - stingrayengine.com
+- stitch.google.com
 - stitch.withgoogle.com
 - stitcher.com
 - stlouisbmw.net
