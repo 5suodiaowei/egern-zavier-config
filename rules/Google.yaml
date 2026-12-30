@@ -1,6 +1,6 @@
 # NAME: Google (complete)
 # 来源: v2fly/domain-list-community google(含youtube/firebase/android/blogspot/play/deepmind等) + blackmatrix7 Google + 仓库现有 Google.yaml 合并去重
-# 生成: 2026-12-29
+# 生成: 2026-12-30
 no_resolve: true
 domain_set:
   - google-ohttp-relay-safebrowsing.fastly-edge.com
@@ -351,6 +351,7 @@ domain_suffix_set:
   - google-syndication.com
   - google.ad
   - google.ae
+  - google.ai
   - google.al
   - google.am
   - google.as

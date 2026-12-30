@@ -2,7 +2,7 @@
 # 来源: MagicRule 国外相关规则集 (GlobalAI/SocialMediaGlobal/GlobalMedia/Global)
 #      + 手写列表 (Github.yaml / Apple_APNs)
 # 分流规则 (rules) 仍引用各自的原始规则集, 本文件只用于 dns.forward。
-# 生成时间: 2026-12-29, 合并方法见 daily cron 的 re-derive 步骤 (v2: Emby 已剔除)。
+# 生成时间: 2026-12-30, 合并方法见 daily cron 的 re-derive 步骤 (v2: Emby 已剔除)。
 domain_set:
 - 3dna.nationbuilder.com
 - 44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
@@ -49,6 +49,7 @@ domain_set:
 - analytics.welcomesoftware.com
 - anthropic-com.ghost.io
 - anthropic.com.cdn.cloudflare.net
+- antigravity-cli-auto-updater-974169037036.us-central1.run.app
 - antigravity-pa.googleapis.com
 - antigravity.googleapis.com
 - antigravity.static.usercontent.goog
@@ -1287,6 +1288,7 @@ domain_set:
 - irp-cdn.multiscreensite.com
 - isitmaintained.com
 - itvpnpmobile-a.akamaihd.net
+- jetski-webchannel.googleapis.com
 - jfe-cdn.qualtrics.com
 - jotai.org
 - js-1-cdn.airdroid.com
@@ -1327,6 +1329,7 @@ domain_set:
 - legacy-us-images.foundryco.app
 - lf16-larkversion.larksuitecdn.com
 - lf3-lv-buz.vlabstatic.com
+- lh3.googleusercontent.com
 - liblibai-online.liblib.cloud
 - liblibai-web-static.liblib.cloud
 - libraries.hund.io
@@ -2971,6 +2974,7 @@ domain_suffix_set:
 - adorevids.com
 - ads-pixiv.net
 - ads-twitter.com
+- ads.yandex
 - adsadvisor.io
 - adsense.com
 - adsensecustomsearchads.com
@@ -5871,6 +5875,7 @@ domain_suffix_set:
 - brotli.org
 - brourou.com
 - browser.events.data.msn.cn
+- browser.events.data.msn.com
 - browser.run
 - brutalbdsmtube.com
 - brutalfetish.com
@@ -7447,6 +7452,7 @@ domain_suffix_set:
 - data-vocabulary.org
 - data.com
 - data.debugbear.com
+- data.microsoft.com
 - data18.com
 - datacloudmy.com
 - dataframeworks.com
@@ -8135,6 +8141,7 @@ domain_suffix_set:
 - dotvpn.com
 - doub.io
 - doubao-dev.com
+- doubao.link
 - doubaoapps.com
 - doubaocdn.com
 - doubibackup.com
@@ -10861,6 +10868,7 @@ domain_suffix_set:
 - googel.com
 - googil.com
 - googl.com
+- google.ai
 - googlevideo.com
 - googlr.com
 - goolge.com
@@ -19806,6 +19814,7 @@ domain_suffix_set:
 - steemitimages.com
 - steezylist.com
 - steganos.com
+- stel.com
 - stellasora.global
 - stepdaughter.love
 - stepfun.ai
@@ -20257,6 +20266,7 @@ domain_suffix_set:
 - telega.info
 - telega.me
 - telekom.com
+- telemetry.microsoft.com
 - telemundo.com
 - telerik.com
 - telesell.com
@@ -21399,6 +21409,7 @@ domain_suffix_set:
 - v2.help
 - v2ex.co
 - v2ex.com
+- v2ex.pro
 - v2fly.org
 - v2ph.com
 - v2ray.com
