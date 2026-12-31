@@ -242,7 +242,7 @@ policy_groups:
     name: Google
     policies:
     - Subscription
-    flatten: true
+    flatten: false
     filter: (?i)美|🇺🇸|美国|US|States|American
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Google_Search.png
     hidden: false
@@ -250,7 +250,7 @@ policy_groups:
     name: Twitter
     policies:
     - Subscription
-    flatten: true
+    flatten: false
     filter: (?i)美|🇺🇸|美国|US|States|American
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Twitter.png
     hidden: false
@@ -258,7 +258,7 @@ policy_groups:
     name: Muse
     policies:
     - Subscription
-    flatten: true
+    flatten: false
     filter: (?i)美|🇺🇸|美国|US|States|American
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Claude.png
     hidden: false
@@ -266,7 +266,7 @@ policy_groups:
     name: Meta
     policies:
     - Subscription
-    flatten: true
+    flatten: false
     filter: (?i)美|🇺🇸|美国|US|States|American
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Facebook.png
     hidden: false
@@ -274,14 +274,14 @@ policy_groups:
     name: 链式前置
     policies:
     - Subscription
-    flatten: true
+    flatten: false
     icon: globe
     hidden: false
 - select:
     name: 家宽链式
     policies:
     - Subscription
-    flatten: true
+    flatten: false
     filter: -住宅-链式$
     prev_hop: 链式前置
     icon: house
