@@ -274,14 +274,14 @@ policy_groups:
     name: 链式前置
     policies:
     - Subscription
-    flatten: false
+    flatten: true
     icon: globe
     hidden: false
 - select:
     name: 家宽链式
     policies:
     - Subscription
-    flatten: false
+    flatten: true
     filter: -住宅-链式$
     prev_hop: 链式前置
     icon: house
@@ -306,6 +306,27 @@ policy_groups:
     icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Apple.png
     hidden: true
 rules:
+# WebRTC 防漏：STUN 一律拒绝（语音 STUN 两主机在 Claude 集里已先命中 Muse 组放行）
+- domain:
+    match: meta-ai-realtime.facebook.com
+    policy: Muse
+    disabled: false
+- domain:
+    match: edge-stun.facebook.com
+    policy: Muse
+    disabled: false
+- domain_keyword:
+    match: stun
+    policy: REJECT
+    disabled: false
+- dest_port:
+    match: "19302-19309,3478-3479,5349"
+    policy: REJECT
+    disabled: false
+- protocol:
+    match: stun
+    policy: REJECT
+    disabled: false
 - domain:
     match: o4505782787964928.ingest.sentry.io
     policy: REJECT
@@ -341,19 +362,6 @@ rules:
 - rule_set:
     match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/Claude.yaml
     policy: Muse
-    disabled: false
-# WebRTC 防漏：STUN 一律拒绝（语音 STUN 两主机在 Claude 集里已先命中 Muse 组放行）
-- domain_keyword:
-    match: stun
-    policy: REJECT
-    disabled: false
-- dest_port:
-    match: "19302,3478,5349"
-    policy: REJECT
-    disabled: false
-- protocol:
-    match: stun
-    policy: REJECT
     disabled: false
 - rule_set:
     match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/Meta.yaml
