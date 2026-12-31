@@ -347,7 +347,11 @@ rules:
     match: stun
     policy: REJECT
     disabled: false
-- protocol:
+- dest_port:
+    match: "19302,3478,5349"
+    policy: REJECT
+    disabled: false
+  - protocol:
     match: stun
     policy: REJECT
     disabled: false
