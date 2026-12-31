@@ -272,6 +272,22 @@ policy_groups:
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Facebook.png
     hidden: false
 - select:
+    name: 链式前置
+    policies:
+    - Subscription
+    flatten: true
+    icon: globe
+    hidden: false
+- select:
+    name: 家宽链式
+    policies:
+    - Subscription
+    flatten: true
+    filter: ^美国-住宅-链式$
+    prev_hop: 链式前置
+    icon: house
+    hidden: false
+- select:
     name: Telegram
     policies:
     - Subscription
