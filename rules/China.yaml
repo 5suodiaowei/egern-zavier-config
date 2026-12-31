@@ -1,7 +1,7 @@
 # NAME: China
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-29 18:46:32
+# UPDATED: 2026-12-30 22:14:14
 no_resolve: true
 domain_set:
   - "api.blipsandchitz.me"
@@ -2078,6 +2078,7 @@ domain_suffix_set:
   - "eefcdn.com"
   - "eefocus.com"
   - "eeyy.com"
+  - "effirst.com"
   - "eflycloud.com"
   - "egsea.com"
   - "ehaier.com"
@@ -4156,6 +4157,7 @@ domain_suffix_set:
   - "nfpeople.com"
   - "ngabbs.com"
   - "ngacn.cc"
+  - "ngarihealth.com"
   - "nia-teams.com"
   - "nic.xin"
   - "nicaifu.com"
@@ -6877,7 +6879,6 @@ ip_cidr_set:
   - "103.205.4.0/22"
   - "103.207.228.0/22"
   - "103.208.12.0/22"
-  - "103.208.48.0/22"
   - "103.209.112.0/22"
   - "103.209.136.0/22"
   - "103.21.116.0/22"
@@ -9771,7 +9772,6 @@ ip_cidr_set:
   - "27.0.130.0/23"
   - "27.0.164.0/22"
   - "27.0.204.0/22"
-  - "27.0.208.0/21"
   - "27.0.80.0/21"
   - "27.106.204.0/22"
   - "27.109.124.0/22"

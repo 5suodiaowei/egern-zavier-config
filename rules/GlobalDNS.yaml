@@ -2,7 +2,7 @@
 # 来源: MagicRule 国外相关规则集 (GlobalAI/SocialMediaGlobal/GlobalMedia/Global)
 #      + 手写列表 (Github.yaml / Apple_APNs)
 # 分流规则 (rules) 仍引用各自的原始规则集, 本文件只用于 dns.forward。
-# 生成时间: 2026-12-30, 合并方法见 daily cron 的 re-derive 步骤 (v2: Emby 已剔除)。
+# 生成时间: 2026-12-31, 合并方法见 daily cron 的 re-derive 步骤 (v2: Emby 已剔除)。
 domain_set:
 - 3dna.nationbuilder.com
 - 44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
@@ -2182,6 +2182,7 @@ domain_set:
 - wandi-6402.kxcdn.com
 - wanx.biz.aliyun.com
 - wanxiang.aliyun.com
+- watch.tableplus.com
 - wcpstatic.microsoft.com
 - wctour-images.worldchess.com
 - web-9gikcbug35bad3a8-1304825656.tcloudbaseapp.com
@@ -12580,6 +12581,7 @@ domain_suffix_set:
 - instreet.com
 - instructables.com
 - insuyo.xyz
+- int-azure-api.net
 - intagram.com
 - intagrm.com
 - intc.com
@@ -15799,6 +15801,7 @@ domain_suffix_set:
 - namemybeats.com
 - namu.wiki
 - nan-net.com
+- nano.org
 - nanopool.org
 - nanyang.com
 - nanyangpost.com
@@ -19756,6 +19759,7 @@ domain_suffix_set:
 - starott.com
 - starp2p.com
 - starplus.com
+- starrails.com
 - starship-ent.com
 - starsze.icu
 - start.com
@@ -21353,6 +21357,7 @@ domain_suffix_set:
 - usvimosquitoproject.com
 - ut-assets.com
 - utdstc.com
+- utopia.cool
 - utopianpal.com
 - uug22.com
 - uug23.com
