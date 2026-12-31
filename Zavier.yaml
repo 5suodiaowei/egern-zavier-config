@@ -150,12 +150,10 @@ real_ip_domains:
 - '*.msftconnecttest.com'
 - '*.msftncsi.com'
 - '*.srv.nintendo.net'
-- '*.stun.playstation.net'
 - xbox.*.microsoft.com
 - '*.xboxlive.com'
 - '*.logon.battlenet.com.cn'
 - '*.logon.battle.net'
-- stun.l.google.com
 - easy-login.10099.com.cn
 - '*-update.xoyocdn.com'
 - '*.prod.cloud.netflix.com'
@@ -345,6 +343,10 @@ rules:
     policy: Muse
     disabled: false
 # WebRTC 防漏：STUN 一律拒绝（语音 STUN 两主机在 Claude 集里已先命中 Muse 组放行）
+- domain_keyword:
+    match: stun
+    policy: REJECT
+    disabled: false
 - protocol:
     match: stun
     policy: REJECT
