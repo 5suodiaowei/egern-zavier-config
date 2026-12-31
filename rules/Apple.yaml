@@ -1,7 +1,7 @@
 # NAME: Apple
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-19 16:29:47
+# UPDATED: 2026-12-30 16:02:02
 no_resolve: true
 domain_set:
   - "a1.mzstatic.com"
@@ -93,6 +93,7 @@ domain_set:
   - "dd-cdn.origin-apple.com.akadns.net"
   - "dejavu.apple.com"
   - "developer.apple.com"
+  - "device-config.pcms.apple.com"
   - "devimages-cdn.apple.com"
   - "devstreaming-cdn.apple.com"
   - "discussionschinese.apple.com"
