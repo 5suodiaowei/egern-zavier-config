@@ -339,10 +339,6 @@ rules:
     match: edge-stun.facebook.com
     policy: Muse
     disabled: false
-- protocol:
-    match: udp
-    policy: REJECT
-    disabled: false
 - domain_keyword:
     match: stun
     policy: REJECT
