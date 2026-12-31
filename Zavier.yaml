@@ -327,6 +327,11 @@ rules:
     match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/Claude.yaml
     policy: Muse
     disabled: false
+# WebRTC 防漏：STUN 一律拒绝（语音 STUN 两主机在 Claude 集里已先命中 Muse 组放行）
+- protocol:
+    match: stun
+    policy: REJECT
+    disabled: false
 - rule_set:
     match: https://raw.githubusercontent.com/5suodiaowei/egern-zavier-config/main/rules/Meta.yaml
     policy: Meta
