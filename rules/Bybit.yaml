@@ -1,0 +1,8 @@
+# NAME: Bybit
+# 来源: 手工集, 2026-12-31 爸爸手机连接实测: App 接口走马甲域名 byabcde.com / bybdc6.com, 行情 ws2.bybit.biz; keyword bybit 覆盖 bybit.com / bybitglobal.com / bybit.kz / bybit.biz 等全部带 bybit 域名
+# 生成: 2026-12-31
+no_resolve: true
+domain_keyword_set:
+  - bybit
+  - byabcde
+  - bybdc6
