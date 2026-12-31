@@ -173,6 +173,7 @@ policy_groups:
     name: Global
     policies:
     - Subscription
+    - 家宽链式
     - US
     - HK
     - JP
