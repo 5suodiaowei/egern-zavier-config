@@ -242,32 +242,56 @@ policy_groups:
     name: Google
     policies:
     - Subscription
+    - 家宽链式
+    - US
+    - HK
+    - JP
+    - KR
+    - SG
+    - TW
     flatten: false
-    filter: (?i)美|🇺🇸|美国|US|States|American
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Google_Search.png
     hidden: false
 - select:
     name: Twitter
     policies:
     - Subscription
+    - 家宽链式
+    - US
+    - HK
+    - JP
+    - KR
+    - SG
+    - TW
     flatten: false
-    filter: (?i)美|🇺🇸|美国|US|States|American
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Twitter.png
     hidden: false
 - select:
     name: Muse
     policies:
     - Subscription
+    - 家宽链式
+    - US
+    - HK
+    - JP
+    - KR
+    - SG
+    - TW
     flatten: false
-    filter: (?i)美|🇺🇸|美国|US|States|American
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Claude.png
     hidden: false
 - select:
     name: Meta
     policies:
     - Subscription
+    - 家宽链式
+    - US
+    - HK
+    - JP
+    - KR
+    - SG
+    - TW
     flatten: false
-    filter: (?i)美|🇺🇸|美国|US|States|American
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Facebook.png
     hidden: false
 - select:
