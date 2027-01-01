@@ -2,7 +2,7 @@
 # 来源: MagicRule 国外相关规则集 (GlobalAI/SocialMediaGlobal/GlobalMedia/Global)
 #      + 手写列表 (Github.yaml / Apple_APNs)
 # 分流规则 (rules) 仍引用各自的原始规则集, 本文件只用于 dns.forward。
-# 生成时间: 2026-12-31, 合并方法见 daily cron 的 re-derive 步骤 (v2: Emby 已剔除)。
+# 生成时间: 2027-01-01, 合并方法见 daily cron 的 re-derive 步骤 (v2: Emby 已剔除)。
 domain_set:
 - 3dna.nationbuilder.com
 - 44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
@@ -15,6 +15,7 @@ domain_set:
 - adblogger.vk.ru
 - adkit.9pub.io
 - adobeereg.com
+- ads-api.twitter.com
 - ads.vk.com
 - ads.vk.ru
 - adv.vk.ru
@@ -108,6 +109,7 @@ domain_set:
 - ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com
 - ark.ap-southeast.bytepluses.com
 - ark.cn-beijing.volces.com
+- arpeggi-prod-public.s3.us-west-2.amazonaws.com
 - as-dash-uk-live.akamaized.net
 - as-hls-uk-live.akamaized.net
 - asia-northeast1-texttospeech.googleapis.com
@@ -840,6 +842,10 @@ domain_set:
 - cueme-api.quark.cn
 - cwsimages.ingramcontent.com
 - cwtv-amd-akamai.akamaized.net
+- d-id-animations-prod.s3.us-west-2.amazonaws.com
+- d-id-clips-prod.s3.us-west-2.amazonaws.com
+- d-id-public-bucket.s3.us-west-2.amazonaws.com
+- d-id-talks-prod.s3.us-west-2.amazonaws.com
 - d151l6v8er5bdm.cloudfront.net
 - d17lx9ucc6k9fc.cloudfront.net
 - d1k2us671qcoau.cloudfront.net
@@ -1485,6 +1491,7 @@ domain_set:
 - ntp6.ntp-servers.net
 - ntp7.ntp-servers.net
 - o.n1mp.org
+- o30969.ingest.us.sentry.io
 - oaos-resources.allstate.com
 - objects.hit.moe
 - ocsp.digicert.com
@@ -1635,6 +1642,11 @@ domain_set:
 - resources.whatwg.org
 - rest.happierleads.com
 - reviews-badge.capterra.com
+- rh-canvas-files.xiaoyaoyou.com
+- rh-canvas-static.xiaoyaoyou.com
+- rh-hk-canvas-files.xiaoyaoyou.com
+- rh-hk-images.xiaoyaoyou.com
+- rh-images.xiaoyaoyou.com
 - rs-cdn.splashtop.com
 - rsms.me
 - rss.4040940.xyz
@@ -2103,6 +2115,7 @@ domain_set:
 - uim.9uu22.com
 - unavatar.io
 - unsubscribe-imgs.leavemealone.com
+- updream.bilibili.com
 - upload.teftera.com
 - uploadcare.mwcglobalprofile.com
 - uploads-cdn.omnicalculator.com
@@ -2185,6 +2198,7 @@ domain_set:
 - watch.tableplus.com
 - wcpstatic.microsoft.com
 - wctour-images.worldchess.com
+- weave.figma.com
 - web-9gikcbug35bad3a8-1304825656.tcloudbaseapp.com
 - web-assets.esetstatic.com
 - web-assets.otogi-frontier.com
@@ -2834,6 +2848,7 @@ domain_suffix_set:
 - acer-group.com
 - acer.com
 - acesofthunder.net
+- acestudio.ai
 - acevpn.com
 - acg18.me
 - acgbox.org
@@ -3292,6 +3307,7 @@ domain_suffix_set:
 - akidoo.top
 - akile.io
 - akinator.com
+- akool.com
 - akow.org
 - akthelp.com
 - alabout.com
@@ -3932,6 +3948,7 @@ domain_suffix_set:
 - arabysexy.mobi
 - arc.net
 - arcadewank.com
+- arcads.ai
 - arcane.com
 - arcgis.com
 - arcgisonline.com
@@ -3963,6 +3980,7 @@ domain_suffix_set:
 - armorgames.com
 - armovs.com
 - arnoldrenderer.com
+- arpeggi.io
 - arphic.com
 - art1lib.com
 - artcam.com
@@ -5405,6 +5423,7 @@ domain_suffix_set:
 - blurams.com
 - blylq.buzz
 - blz-contentstack.com
+- blzstatic.com
 - bmdru.com
 - bmia.org
 - bmj.com
@@ -5721,6 +5740,7 @@ domain_suffix_set:
 - boomio-cdn.com
 - boomplay.com
 - boomtrain.com
+- boomy.com
 - booru.org
 - bootstrapcdn.com
 - bootyliciousmag.com
@@ -6214,6 +6234,8 @@ domain_suffix_set:
 - capitalg.com
 - capitalgames.com
 - capitaliq.com
+- captions-cdn.xyz
+- captions.ai
 - capturingreality.com
 - carbon.com
 - card.io
@@ -7192,6 +7214,7 @@ domain_suffix_set:
 - creampieforgranny.com
 - createspace.com
 - createwhatsnext.com
+- creatify.ai
 - creativecloud.com
 - creativecommons.engineering
 - creativecommons.org
@@ -7359,6 +7382,7 @@ domain_suffix_set:
 - czechwifeswap.com
 - cztv117.shop
 - d-fukyu.com
+- d-id.com
 - d-trust.net
 - d-upp.com
 - d.cash
@@ -9749,6 +9773,8 @@ domain_suffix_set:
 - flk-ipfs.xyz
 - floorp.app
 - floppy-tits.com
+- flora.ai
+- florafauna.ai
 - flova.ai
 - flow.dev
 - flow.google
@@ -11252,6 +11278,7 @@ domain_suffix_set:
 - hebiphone.com
 - hecaitou.net
 - hechaji.com
+- hedra.com
 - hegre-art.com
 - hegre.com
 - heiguab.top
@@ -13643,6 +13670,8 @@ domain_suffix_set:
 - kisscos.net
 - kissjav.com
 - kissjav.li
+- kits.ai
+- kitsstorage.com
 - kiwi.kz
 - kiwibrowser.com
 - kiwix.org
@@ -13897,7 +13926,6 @@ domain_suffix_set:
 - lexica.art
 - lexisnexis.com
 - lezpoo.com
-- lf3-static.bytednsdoc.com
 - lfai.foundation
 - lg.com
 - lgappstv.com
@@ -15109,6 +15137,7 @@ domain_suffix_set:
 - minzhuzhongguo.org
 - miohentai.com
 - mirabilis.com
+- mirage.app
 - miraheze.org
 - mirailab.tech
 - mirandaicq.com
@@ -15523,6 +15552,7 @@ domain_suffix_set:
 - mts-ws.net
 - mtt.org
 - mtvnservices.com
+- mubert.com
 - mubi.com
 - mubicdn.net
 - muchohentai.com
@@ -16459,6 +16489,7 @@ domain_suffix_set:
 - nudekenya.com
 - nudelive.com
 - nudematurewomenpics.com
+- nudeov.com
 - nudes7.com
 - nudespree.com
 - nudeteen.org
@@ -16847,6 +16878,7 @@ domain_suffix_set:
 - optifine.net
 - optimumssl.com
 - opus-gaming.com
+- opus.pro
 - oracle.com
 - oraclecloud.com
 - oraclefoundation.org
@@ -17458,6 +17490,7 @@ domain_suffix_set:
 - pokerstars.net
 - poki-cdn.com
 - politicalchina.org
+- pollo.ai
 - poloniex.com
 - polyfill-fastly.io
 - polygon.com
@@ -17661,6 +17694,7 @@ domain_suffix_set:
 - prostores.com
 - prostudiobeatscybersale.com
 - prothots.com
+- protobuf.dev
 - proton.me
 - protondb.com
 - protonmail.com
@@ -18475,6 +18509,8 @@ domain_suffix_set:
 - runkit-packages.com
 - runkitcdn.com
 - runnike.com
+- runninghub.ai
+- runninghub.cn
 - runningnike.com
 - runway.com
 - runwayescorts.com
@@ -18708,6 +18744,7 @@ domain_suffix_set:
 - screw-my-wife.com
 - scribd.com
 - scribdassets.com
+- scriptcat.org
 - scripts.gatorapi.com
 - scriptspot.com
 - scrolller.com
@@ -19754,7 +19791,6 @@ domain_suffix_set:
 - starfieldtech.com
 - starfox.com
 - stargazer-games.com
-- starling.zijieapi.com
 - starlink.com
 - starott.com
 - starp2p.com
@@ -19932,6 +19968,8 @@ domain_suffix_set:
 - subhd.tv
 - sublimedirectory.com
 - sublimetext.com
+- submagic.co
+- submagic.pro
 - submarin.online
 - submittal-log.com
 - submityourflicks.com
@@ -20205,6 +20243,7 @@ domain_suffix_set:
 - tbsn.org
 - tbssqh.org
 - tcwqqdy.guru
+- tdacestudio.com
 - tdesktop.com
 - tdev.by
 - teacherfucksteens.com
@@ -20797,6 +20836,7 @@ domain_suffix_set:
 - trae.cn
 - trae.com.cn
 - trae.guru
+- traecdn.ai
 - trafficdeposit.com
 - traffichaus.com
 - trafficmanager.net
@@ -21297,6 +21337,7 @@ domain_suffix_set:
 - upcitemdb.com
 - updatetube.com
 - updownradar.com
+- updream.cn
 - upfrontcfd.com
 - upfrontfea.com
 - upghsbc.com
@@ -22222,6 +22263,7 @@ domain_suffix_set:
 - wearehairy.com
 - wearn.com
 - weav.xyz
+- weavy.ai
 - web-instagram.net
 - web.app
 - web.dev
