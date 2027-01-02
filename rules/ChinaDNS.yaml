@@ -5,7 +5,7 @@
 # 注意: Emby 三服 (Yuchu/Haitun/9527) 与 emby.alexzavier.ccwu.cc / rexnow.tv 已于 2026-12-10 按用户要求删除, 不再并入。
 # 注意: 腾讯/阿里/百度/抖音四个厂商列表不在这里, 它们各有自己的转发 (走自家 DNS);
 #      分流规则 (rules) 仍引用各自的原始规则集, 本文件只用于 dns.forward。
-# 生成时间: 2027-01-01, 合并方法见 daily cron 的 re-derive 步骤 (v2: Emby 已剔除)。
+# 生成时间: 2027-01-02, 合并方法见 daily cron 的 re-derive 步骤 (v2: Emby 已剔除)。
 domain_set:
 - 00713915daab0be43def5c338c02c80b.dlied1.cdntips.net
 - 0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com
@@ -293,7 +293,6 @@ domain_set:
 - dayeyun.live.tempsource.cjyun.org
 - dazulive.cbg.cn
 - dbiptv.sn.chinamobile.com
-- dc.applicationinsights.azure.com
 - dc.services.visualstudio.com
 - dd-cdn.origin-apple.com.akadns.net
 - default.exp-tas.com
@@ -639,7 +638,6 @@ domain_set:
 - live.ahsz.tv
 - live.aikan.miguvideo.com
 - live.aiyicheng.com.cn
-- live.applicationinsights.azure.com
 - live.appwuhan.com
 - live.aqbtv.cn
 - live.bcrmtzx.com
@@ -1051,26 +1049,6 @@ domain_set:
 - prod-support.apple-support.akadns.net
 - prodforza.blob.core.windows.net
 - production-copilot-host-westus.webpubsub.azure.com
-- productionresultssa0.blob.core.windows.net
-- productionresultssa1.blob.core.windows.net
-- productionresultssa10.blob.core.windows.net
-- productionresultssa11.blob.core.windows.net
-- productionresultssa12.blob.core.windows.net
-- productionresultssa13.blob.core.windows.net
-- productionresultssa14.blob.core.windows.net
-- productionresultssa15.blob.core.windows.net
-- productionresultssa16.blob.core.windows.net
-- productionresultssa17.blob.core.windows.net
-- productionresultssa18.blob.core.windows.net
-- productionresultssa19.blob.core.windows.net
-- productionresultssa2.blob.core.windows.net
-- productionresultssa3.blob.core.windows.net
-- productionresultssa4.blob.core.windows.net
-- productionresultssa5.blob.core.windows.net
-- productionresultssa6.blob.core.windows.net
-- productionresultssa7.blob.core.windows.net
-- productionresultssa8.blob.core.windows.net
-- productionresultssa9.blob.core.windows.net
 - psg-int-centralus.cloudapp.net
 - psg-int-eastus.cloudapp.net
 - publicassets.cdn-apple.com
@@ -2635,6 +2613,7 @@ domain_suffix_set:
 - applezh.com
 - applf.com
 - applfe.com
+- applicationinsights.azure.com
 - applicationinsights.io
 - applicationinsights.net
 - applle.com
@@ -2789,6 +2768,7 @@ domain_suffix_set:
 - azurecosmosdb.net
 - azurecr-test.cn
 - azurecr.cn
+- azurecr.io
 - azuredatabricks.net
 - azuredevopslaunch.com
 - azuredigitaltwin.com
@@ -6051,7 +6031,6 @@ domain_suffix_set:
 - imqq.com
 - imsyy.com
 - imweb.io
-- in.applicationinsights.azure.com
 - inanguapi.com
 - incopat.com
 - indeedpower.com
@@ -6079,6 +6058,7 @@ domain_suffix_set:
 - inspirecloud.com
 - insta360.com
 - instreet.com
+- int-azure-api.net
 - interface.music.163.com
 - interface3.music.163.com
 - internetexplorer.co
